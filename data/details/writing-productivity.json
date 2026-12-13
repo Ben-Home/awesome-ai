@@ -455,5 +455,47 @@
       "docs": "https://developers.deepl.com/docs"
     },
     "checked": "2026-12-10"
+  },
+  "https://github.com/Orkas-AI/Orkas": {
+    "summary": "Orkas is an open-source desktop app that works as a team of AI agents. You give the Commander a goal; it handles small tasks itself and, for bigger work, splits it into to-dos and hands each part to a specialist agent, then combines the results. Sixteen specialists ship with the app, covering research reports, articles and newsletters, slide decks, Word, Excel and PDF files, images, video and voice-overs, websites and e-commerce work. Projects keep the goal, rules, memory and files together so later conversations pick up where earlier ones stopped, and it can also coordinate coding agents such as Claude Code and Codex.",
+    "pricing": "Free and open source under MIT. The app includes starter credits for the built-in Orkas model, and you can use your own model API keys instead.",
+    "requirements": "macOS or Windows. An API key for your chosen model provider if you do not use the built-in model.",
+    "maker": "Orkas",
+    "license": "MIT",
+    "highlights": [
+      "Commander that plans work and delegates it to specialist agents",
+      "16 built-in specialists, more in an agent marketplace",
+      "Projects with goals, rules, memory and files",
+      "Editable presentations, reports and office documents",
+      "Scheduled automations and connectors",
+      "Local-first desktop app for macOS and Windows"
+    ],
+    "useCases": [
+      "Turn project notes into a report and a matching slide deck",
+      "Run market or competitor research and get a written summary",
+      "Draft articles, newsletters and social posts from one brief",
+      "Coordinate several agents on a multi-step deliverable"
+    ],
+    "gettingStarted": [
+      "Download the desktop app for macOS or Windows from the Orkas website.",
+      "Use the built-in model's starter credits, or add your own model API key in settings.",
+      "Create a project, add your files and describe the goal to the Commander.",
+      "Review the to-dos it proposes, then let the specialists produce the deliverables."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "OpenCode"
+    ],
+    "limitations": [
+      "Desktop only; there is no web version.",
+      "Output quality depends on the model you connect, and long multi-agent runs use more model credits."
+    ],
+    "links": {
+      "website": "https://orkas.ai",
+      "github": "https://github.com/Orkas-AI/Orkas",
+      "docs": "https://github.com/Orkas-AI/Orkas#readme"
+    },
+    "checked": "2026-12-14"
   }
 }

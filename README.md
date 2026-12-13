@@ -2,16 +2,24 @@
 
 # Awesome AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**A curated, weekly-updated list of AI tools, MCP servers, agent skills and open models, sorted by category.**
+**A curated, hand-checked list of AI tools, MCP servers, agent skills and open models.**
 542 entries in 15 categories, 506 with a copy-paste setup command.
 
-[**Browse the website**](https://awesome-ai.yusufstar.com) · [Connect your AI](#use-this-list-from-your-ai) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [Sponsor](https://github.com/sponsors/YusufStar)
+[![Entries](https://img.shields.io/badge/entries-542-6366f1?style=flat-square)](#-contents)
+[![Setup commands](https://img.shields.io/badge/setup%20commands-506-0ea5e9?style=flat-square)](SECURITY.md)
+[![MCP server](https://img.shields.io/badge/MCP-server-84cc16?style=flat-square)](#-use-this-list-from-your-ai)
+[![Updated twice a week](https://img.shields.io/github/last-commit/YusufStar/awesome-ai?style=flat-square&label=updated)](CHANGELOG.md)
+[![Stars](https://img.shields.io/github/stars/YusufStar/awesome-ai?style=flat-square&color=f59e0b)](https://github.com/YusufStar/awesome-ai/stargazers)
+[![Sponsors](https://img.shields.io/github/sponsors/YusufStar?style=flat-square&color=ea4aaa&label=sponsors)](https://github.com/sponsors/YusufStar)
+[![License: CC0](https://img.shields.io/badge/license-CC0-64748b?style=flat-square)](LICENSE)
 
-<sub>Last updated: 2026-12-12 · Every link checked by hand and by a weekly link checker.</sub>
+[🌐 **Browse the website**](https://awesome-ai.yusufstar.com) · [🔌 Connect your AI](#-use-this-list-from-your-ai) · [📰 Changelog](CHANGELOG.md) · [🤝 Contribute](CONTRIBUTING.md) · [💖 Sponsor](https://github.com/sponsors/YusufStar)
+
+<sub>Last updated: 2026-12-13 · Every link checked by hand and by a weekly link checker.</sub>
 
 </div>
 
-## Use this list from your AI
+## 🔌 Use this list from your AI
 
 This list is also an MCP server. Add it once, and your agent can search the list and get the exact setup command for any MCP server, skill or tool on it.
 
@@ -73,40 +81,51 @@ Then ask things like:
 
 The server is read-only: it returns commands, and your agent shows them to you before running anything. Every command it returns was first checked by a maintainer against the project's own docs ([how that works](SECURITY.md)).
 
-## Why this list
+## ✨ Why this list
 
-- **Fresh.** Reviewed every week. Dead projects, pivoted companies and archived repos are removed, not left to rot.
-- **Short.** The tools worth knowing in each category, most useful first. Not every AI startup that launched this month.
-- **Ready to install.** Where a project documents a one-line install, it sits right under the entry, copied from the official docs.
-- **License-aware.** Non-commercial models are tagged `NC`, so you know what you can use in a product.
+- 🔄 **Fresh.** Reviewed twice a week. Dead projects, pivoted companies and archived repos are removed, not left to rot.
+- ✂️ **Short.** The tools worth knowing in each category, most useful first. Not every AI startup that launched this month.
+- 📋 **Ready to install.** Where a project documents a one-line install, it sits right under the entry, copied from the official docs.
+- ⚖️ **License-aware.** Non-commercial models are tagged `NC`, so you know what you can use in a product.
 
-**Tags:** `OSS` open source · `Free` free to use, not open source · `Freemium` free tier + paid · `Paid` paid only · `NC` non-commercial license
+### Legend
 
-Read a command before you run it: these are copied from each project's own docs, and they run on your machine.
+| Tag | Meaning |
+|---|---|
+| `OSS` | 🟢 Open source |
+| `Free` | 🔵 Free to use, not open source |
+| `Freemium` | 🟡 Free tier plus paid plans |
+| `Paid` | 🟠 Paid only |
+| `NC` | 🔴 Non-commercial license: not for use in a product |
 
-## Contents
+> [!TIP]
+> Read a command before you run it: these are copied from each project's own docs, and they run on your machine.
+
+## 📑 Contents
 
 <!-- CONTENTS:START -->
-- [Chat Assistants](#chat-assistants) (14)
-- [Search & Research](#search--research) (7)
-- [Writing & Productivity](#writing--productivity) (10)
-- [Coding Agents & IDEs](#coding-agents--ides) (25)
-- [MCP Servers](#mcp-servers) (54)
-- [Agent Skills & Plugins](#agent-skills--plugins) (42)
-- [Agent Frameworks](#agent-frameworks) (15)
-- [Open Models & Local AI](#open-models--local-ai) (19)
-- [LLM Developer Tools](#llm-developer-tools) (20)
-- [Image Generation & Editing](#image-generation--editing) (35)
-- [Video Generation & Editing](#video-generation--editing) (17)
-- [Audio, Music & Voice](#audio-music--voice) (30)
-- [3D & Animation](#3d--animation) (35)
-- [Game Development](#game-development) (81)
-- [Learning & Community](#learning--community) (25)
+| | Category | Entries |
+|:-:|---|--:|
+| 💬 | [Chat Assistants](#chat-assistants) | 14 |
+| 🔎 | [Search & Research](#search--research) | 7 |
+| ✍️ | [Writing & Productivity](#writing--productivity) | 10 |
+| 🧑‍💻 | [Coding Agents & IDEs](#coding-agents--ides) | 25 |
+| 🔌 | [MCP Servers](#mcp-servers) | 136 |
+| 🧩 | [Agent Skills & Plugins](#agent-skills--plugins) | 73 |
+| 🤖 | [Agent Frameworks](#agent-frameworks) | 15 |
+| 🧠 | [Open Models & Local AI](#open-models--local-ai) | 19 |
+| 🛠️ | [LLM Developer Tools](#llm-developer-tools) | 20 |
+| 🎨 | [Image Generation & Editing](#image-generation--editing) | 35 |
+| 🎬 | [Video Generation & Editing](#video-generation--editing) | 17 |
+| 🎧 | [Audio, Music & Voice](#audio-music--voice) | 30 |
+| 🧊 | [3D & Animation](#3d--animation) | 35 |
+| 🎮 | [Game Development](#game-development) | 81 |
+| 📚 | [Learning & Community](#learning--community) | 25 |
 <!-- CONTENTS:END -->
 
 <!-- LIST:START -->
 
-## Chat Assistants
+## 💬 <a name="chat-assistants"></a>Chat Assistants
 
 General-purpose AI assistants and open-source chat interfaces you can self-host.
 
@@ -133,9 +152,9 @@ General-purpose AI assistants and open-source chat interfaces you can self-host.
 - [Jan](https://github.com/janhq/jan) - Offline-first desktop app for running and chatting with local LLMs, with optional cloud providers. `OSS`
   - Linux: `flatpak install flathub ai.jan.Jan`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Search & Research
+## 🔎 <a name="search--research"></a>Search & Research
 
 AI search engines and deep-research tools that cite their sources.
 
@@ -149,9 +168,9 @@ AI search engines and deep-research tools that cite their sources.
 - [Vane](https://github.com/ItzCrazyKns/Vane) - Self-hosted, privacy-focused AI answer engine (formerly Perplexica) with cited sources and local model support. `OSS`
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) - Autonomous agent that researches a topic across the web and local docs and writes a cited report. `OSS`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Writing & Productivity
+## ✍️ <a name="writing--productivity"></a>Writing & Productivity
 
 AI for writing, meetings, notes, presentations and translation.
 
@@ -174,9 +193,9 @@ AI for writing, meetings, notes, presentations and translation.
 
 - [DeepL](https://www.deepl.com/en/translator) - High-quality text and document translator, with DeepL Write for rewriting and polishing text. `Freemium`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Coding Agents & IDEs
+## 🧑‍💻 <a name="coding-agents--ides"></a>Coding Agents & IDEs
 
 AI coding agents, editors and app builders that write, run and review code.
 
@@ -247,9 +266,9 @@ AI coding agents, editors and app builders that write, run and review code.
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - Open-source AI PR reviewer for GitHub, GitLab and Bitbucket (moved from qodo-ai/pr-agent). `OSS`
   - pip: `pip install "pr-agent[github]"`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## MCP Servers
+## 🔌 <a name="mcp-servers"></a>MCP Servers
 
 Model Context Protocol servers that connect AI agents to browsers, code hosts, databases, clouds and apps. Engine servers for Unity, Unreal, Godot and Blender are under [Game Development](#game-development).
 
@@ -601,9 +620,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Docker CLI plugin that runs MCP servers in isolated containers behind a single gateway. `OSS`
   - Docker: `docker mcp gateway run`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Agent Skills & Plugins
+## 🧩 <a name="agent-skills--plugins"></a>Agent Skills & Plugins
 
 Skill packs, plugins, subagents and rule files that teach coding agents new workflows, plus the tools to install them.
 
@@ -812,9 +831,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) - Hand-picked list of Claude Code skills, agents, status lines, hooks, slash commands and tooling. `Free` `NC`
 - [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) - Curated list of official and community Agent Skills from engineering teams, compatible with many coding agents. `OSS`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Agent Frameworks
+## 🤖 <a name="agent-frameworks"></a>Agent Frameworks
 
 SDKs and frameworks for building your own agents, and agents that drive a browser or a desktop.
 
@@ -854,9 +873,9 @@ SDKs and frameworks for building your own agents, and agents that drive a browse
   - pip: `pip install stagehand`
 - [Claude Computer Use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) - Claude API tool for controlling a desktop through screenshots, mouse and keyboard. `Paid`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Open Models & Local AI
+## 🧠 <a name="open-models--local-ai"></a>Open Models & Local AI
 
 Open-weight models and the tools to run them on your own hardware.
 
@@ -914,9 +933,9 @@ Open-weight models and the tools to run them on your own hardware.
   - macOS/Linux: `curl -fsSL https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/scripts/quickstart.sh | sh`
   - uv: `uv add litellm`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## LLM Developer Tools
+## 🛠️ <a name="llm-developer-tools"></a>LLM Developer Tools
 
 APIs, RAG, vector databases, evaluation, observability and fine-tuning.
 
@@ -984,9 +1003,9 @@ APIs, RAG, vector databases, evaluation, observability and fine-tuning.
   - pip: `pip install mistralai`
   - npm: `npm add @mistralai/mistralai`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Image Generation & Editing
+## 🎨 <a name="image-generation--editing"></a>Image Generation & Editing
 
 Text-to-image models, local image tools and AI image editing.
 
@@ -1057,9 +1076,9 @@ Text-to-image models, local image tools and AI image editing.
   - ComfyUI: `comfy node install ComfyUI-RMBG`
   - git: `git clone https://github.com/1038lab/ComfyUI-RMBG`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Video Generation & Editing
+## 🎬 <a name="video-generation--editing"></a>Video Generation & Editing
 
 Text-to-video and image-to-video models, avatars and AI video editing.
 
@@ -1092,9 +1111,9 @@ Text-to-video and image-to-video models, avatars and AI video editing.
 - [CapCut](https://www.capcut.com) - ByteDance's video and photo editor with auto captions, background removal, AI generation (Seedance, Veo) and the EditPilot timeline assistant. `Freemium`
 - [Captions](https://captions.ai) - Mobile and web editor that auto-cuts talking videos, adds B-roll, captions and translations, and offers AI-twin avatars. `Freemium`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Audio, Music & Voice
+## 🎧 <a name="audio-music--voice"></a>Audio, Music & Voice
 
 Music and sound-effect generation, text-to-speech, voice cloning and audio cleanup.
 
@@ -1171,9 +1190,9 @@ Music and sound-effect generation, text-to-speech, voice cloning and audio clean
 
 - [Wwise Similar Sound Search](https://ai.sony/news/sony-ai-and-audiokinetic-partner-to-create-first-ai-powered-text-to-audio-and-audio-to-audio-sound-effect-search-tool-for-professional-production) - Sony AI and Audiokinetic text-to-audio and audio-to-audio search for SFX libraries inside Wwise (from 2025.1). `Paid`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## 3D & Animation
+## 🧊 <a name="3d--animation"></a>3D & Animation
 
 Text-to-3D and image-to-3D, AI texturing, rigging and motion generation.
 
@@ -1240,9 +1259,9 @@ Text-to-3D and image-to-3D, AI texturing, rigging and motion generation.
 - [BlenderMCP](https://github.com/ahujasid/mcp-for-blender) - Connects Blender to LLM agents through MCP so they can model, set up materials and scenes, and pull assets from Poly Haven, Sketchfab, Hyper3D Rodin and Hunyuan3D (repo now named mcp-for-blender). `OSS`
   - uvx: `uvx mcp-for-blender setup`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Game Development
+## 🎮 <a name="game-development"></a>Game Development
 
 Engine MCP servers, sprite and pixel-art tools, in-game AI, and generative world models.
 
@@ -1412,9 +1431,9 @@ Engine MCP servers, sprite and pixel-art tools, in-game AI, and generative world
 - [Generative Agents](https://github.com/joonspk-research/generative_agents) - Stanford's original "Smallville" generative-agents simulation code that inspired AI Town and many NPC systems. `OSS`
 - [Interactive LLM Powered NPCs](https://github.com/AkshitIreddy/Interactive-LLM-Powered-NPCs) - Mod layer that adds voice/LLM conversations to NPCs in existing games without modifying the game. `OSS`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
-## Learning & Community
+## 📚 <a name="learning--community"></a>Learning & Community
 
 Courses, docs, leaderboards, newsletters and communities to stay current.
 
@@ -1461,17 +1480,17 @@ Courses, docs, leaderboards, newsletters and communities to stay current.
 - [Hugging Face Daily Papers](https://huggingface.co/papers) - Community-curated feed of trending AI papers with linked models and code. `Free`
 - [arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) - Preprint listing of the newest artificial intelligence papers. `Free`
 
-**[⬆ back to top](#contents)**
+**[⬆ back to top](#-contents)**
 
 <!-- LIST:END -->
 
-## Contributing
+## 🤝 Contributing
 
 Know a tool that belongs here, or spotted a dead link? Read [CONTRIBUTING.md](CONTRIBUTING.md) and open an issue or pull request.
 
 If this list saved you time, **star the repo** so others can find it too.
 
-## Sponsors
+## 💖 Sponsors
 
 Keeping every entry and setup command checked takes time each week. If the list is useful to you or your company, you can support it through [GitHub Sponsors](https://github.com/sponsors/YusufStar).
 
@@ -1483,7 +1502,7 @@ _Be the first: your name or logo goes here._
 
 <!-- SPONSORS:END -->
 
-## License
+## 📄 License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)
 

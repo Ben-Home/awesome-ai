@@ -144,7 +144,8 @@ function parse() {
   for (const raw of body.split(/\r?\n/)) {
     const line = raw.trim();
     if (line.startsWith("## ")) {
-      const title = line.slice(3).trim();
+      // "## 🔌 <a name="mcp-servers"></a>MCP Servers": drop the emoji and anchor
+      const title = line.slice(3).replace(/<[^>]+>/g, "").replace(/^[^\p{L}\p{N}]+/u, "").trim();
       cat = { title, slug: slugify(title), intro: "", subcategories: [], count: 0 };
       categories.push(cat);
       sub = null;

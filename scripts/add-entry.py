@@ -74,7 +74,8 @@ def add(path, dry):
     while lines[j - 1] == "":
         j -= 1
     lines[j:j] = [e["line"]] + [f"  - {c['label']}: `{c['command']}`" for c in cmds]
-    slug = re.sub(r"[^a-z0-9]+", "-", re.sub(r"&", "", category[3:].lower())).strip("-")
+    title = re.sub(r"<[^>]+>", "", category[3:])  # "## 🔌 <a name=...></a>MCP Servers"
+    slug = re.sub(r"[^a-z0-9]+", "-", re.sub(r"&", "", title.lower())).strip("-")
     details_file = f"data/details/{slug}.json"
     print(f"{e['name']}: {len(cmds)} commands -> {e['section']} ({details_file})")
     if dry:

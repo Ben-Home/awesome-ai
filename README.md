@@ -314,6 +314,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [SearXNG MCP Server](https://github.com/ihor-sokoliuk/mcp-searxng) - Web search and URL reading for AI clients through a SearXNG instance you run or trust, with no search API key. `OSS`
   - npm: `npm install -g mcp-searxng`
   - Docker: `docker pull isokoliuk/mcp-searxng:latest`
+- [Browserless MCP Server](https://docs.browserless.io/ai-integrations/mcp) - Browserless's hosted server for scraping, searching, mapping and crawling sites, exporting pages and running browser agents in cloud browsers that handle anti-bot measures. `Freemium`
+  - Codex: `codex mcp add browserless --url https://mcp.browserless.io/mcp`
 
 ### Developer Tools & Git
 

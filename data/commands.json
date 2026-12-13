@@ -421,6 +421,15 @@
         }
       ]
     },
+    "https://docs.browserless.io/ai-integrations/mcp": {
+      "commands": [
+        {
+          "label": "Codex",
+          "command": "codex mcp add browserless --url https://mcp.browserless.io/mcp",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://github.com/github/github-mcp-server": {
       "hosts": [
         "githubcopilot.com"

@@ -6190,5 +6190,49 @@
       "pricing": "https://appwrite.io/pricing"
     },
     "checked": "2026-12-13"
+  },
+  "https://docs.browserless.io/ai-integrations/mcp": {
+    "summary": "The Browserless MCP Server connects AI clients to Browserless, a hosted headless browser service. Its smart scraper returns a page as markdown, HTML, extracted JSON or a summary, and handles JavaScript-heavy pages and anti-bot measures. Further tools search the web, map and crawl sites, measure page performance, run custom browser functions, export pages and files, run a browser agent, and manage profiles, sessions, usage and logs. Browserless hosts it as a Streamable HTTP endpoint with OAuth or an API token, and it can also run locally with npx or against a self-hosted Browserless instance.",
+    "pricing": "Browserless has a free tier and paid plans; the server's source is published under the Server Side Public License.",
+    "requirements": "A Browserless account, signed in with OAuth or an API token, and an MCP client that supports remote servers or Node.js for the local package.",
+    "maker": "Browserless",
+    "license": "SSPL-1.0",
+    "highlights": [
+      "Smart scraper with markdown, HTML or JSON output",
+      "Search, map and crawl tools",
+      "Browser agent and custom functions",
+      "Saved files returned as MCP resources",
+      "Hosted, local or self-hosted"
+    ],
+    "useCases": [
+      "Reading JavaScript-heavy or protected pages in an agent",
+      "Crawling a documentation site into markdown",
+      "Exporting pages to PDF or images"
+    ],
+    "gettingStarted": [
+      "Create a Browserless account.",
+      "Add the hosted server to Codex with the command on this page and sign in.",
+      "Ask the agent to scrape a page into markdown.",
+      "Use the crawl tool for content across many pages."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Windsurf"
+    ],
+    "limitations": [
+      "The SSPL license is not an OSI open-source license.",
+      "Tool calls use Browserless account units."
+    ],
+    "links": {
+      "website": "https://www.browserless.io",
+      "github": "https://github.com/browserless/browserless-mcp",
+      "docs": "https://docs.browserless.io/ai-integrations/mcp",
+      "pricing": "https://www.browserless.io/pricing"
+    },
+    "checked": "2026-12-13"
   }
 }

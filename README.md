@@ -456,6 +456,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add datalayer --transport http https://mcp.datalayer.run/mcp`
 - [AntV MCP Server Chart](https://github.com/antvis/mcp-server-chart) - AntV's server that turns data into 26+ chart types, from line and sankey charts to mind maps, flow diagrams and pivot tables. `OSS`
   - npm: `npm install -g @antv/mcp-server-chart`
+- [Appwrite MCP Server](https://github.com/appwrite/mcp) - Appwrite's hosted server for databases, users, functions, teams and storage, with a no-account mode that spins up a temporary project. `OSS`
+  - Claude Code: `claude mcp add --transport http appwrite https://mcp.appwrite.io/`
+  - Claude Code: `claude mcp add appwrite-zero -- uvx mcp-server-appwrite`
 
 ### Cloud & Infrastructure
 

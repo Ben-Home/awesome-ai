@@ -6148,5 +6148,47 @@
       "website": "https://antv.antgroup.com"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/appwrite/mcp": {
+    "summary": "The Appwrite MCP Server exposes Appwrite's API, including databases, users, functions, teams and storage, as tools an MCP client can call. Appwrite hosts it with browser sign-in: the client opens an Appwrite consent screen, the user approves the scopes and no API keys are copied. Run locally without credentials, it offers Appwrite Zero, where the agent creates a temporary project that lasts an hour and can be claimed by signing in. The server is listed in the official MCP Registry and Appwrite also ships a Claude Code plugin with SDK skills.",
+    "pricing": "The server is open source under the MIT license; Appwrite Cloud has a free plan and paid plans, and Appwrite Zero projects are free and temporary.",
+    "requirements": "An Appwrite Cloud account for the hosted server, or uv for the local Appwrite Zero mode.",
+    "maker": "Appwrite",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server with OAuth consent and scopes",
+      "No-account Appwrite Zero projects",
+      "Covers databases, users, functions, teams and storage",
+      "Listed in the official MCP Registry",
+      "Companion Claude Code plugin"
+    ],
+    "useCases": [
+      "Creating a backend with tables, auth and storage from a coding agent",
+      "Prototyping an app on a temporary project before signing up",
+      "Managing users and functions in an existing Appwrite project"
+    ],
+    "gettingStarted": [
+      "Add the hosted server to Claude Code with the command on this page.",
+      "Run the MCP menu in Claude Code and approve the Appwrite consent screen.",
+      "Or try the Appwrite Zero command to work without an account.",
+      "Claim a Zero project within about a day if you want to keep it."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Appwrite Zero projects expire after an hour unless extended or claimed, and each network can create five a day."
+    ],
+    "links": {
+      "website": "https://appwrite.io",
+      "github": "https://github.com/appwrite/mcp",
+      "docs": "https://appwrite.io/docs/tooling/mcp",
+      "pricing": "https://appwrite.io/pricing"
+    },
+    "checked": "2026-12-13"
   }
 }

@@ -1026,6 +1026,23 @@
         }
       ]
     },
+    "https://github.com/appwrite/mcp": {
+      "hosts": [
+        "appwrite.io"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http appwrite https://mcp.appwrite.io/",
+          "approved": "2026-12-13"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add appwrite-zero -- uvx mcp-server-appwrite",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://github.com/awslabs/mcp": {
       "commands": [
         {

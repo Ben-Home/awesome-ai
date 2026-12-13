@@ -279,7 +279,13 @@ async function handle(msg: Rpc, ctx: Context): Promise<object | null> {
       return reply({
         protocolVersion: PROTOCOLS.includes(asked) ? asked : PROTOCOLS[1],
         capabilities: { tools: {} },
-        serverInfo: { name: "awesome-ai", title: "Awesome AI", version: "1.0.0" },
+        serverInfo: {
+          name: "awesome-ai",
+          title: "Awesome AI",
+          version: "1.0.1",
+          websiteUrl: "https://awesome-ai.yusufstar.com",
+          icons: [{ src: "https://awesome-ai.yusufstar.com/icon.svg", mimeType: "image/svg+xml", sizes: ["any"] }],
+        },
         instructions: INSTRUCTIONS,
       });
     }

@@ -3,7 +3,16 @@
   "name": "io.github.YusufStar/awesome-ai",
   "title": "Awesome AI",
   "description": "Curated directory of AI tools, MCP servers and agent skills, with checked setup commands.",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "icons": [
+    {
+      "src": "https://awesome-ai.yusufstar.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "websiteUrl": "https://awesome-ai.yusufstar.com/connect",
   "repository": {
     "url": "https://github.com/YusufStar/awesome-ai",

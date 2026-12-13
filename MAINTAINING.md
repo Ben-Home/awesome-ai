@@ -45,6 +45,8 @@ Before the first commit set git user.name "Yusuf yıldız" and user.email "10736
 If gh is not authenticated, skip triage and the release and say so. If pushing to main is refused, stop and report the exact error.
 ```
 
+The cloud task pushes through the Claude GitHub App, which must be installed on this repository with write access (github.com/apps/claude). Without it the run commits locally and the push fails with a 403. Its sandbox also adds a hook asking to rewrite commits to a Claude identity; the prompt overrides it.
+
 To run the same routine from Claude Desktop instead (on this Mac, in `/Users/yusufstar/Desktop/awesome-ai`), create a scheduled task there with the same prompt and schedule, and disable the cloud one so they do not both run. The repository's `.claude/settings.json` turns off commit attribution for local runs.
 
 ### Entry files

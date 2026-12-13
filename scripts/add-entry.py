@@ -9,7 +9,7 @@ text, runs the command lint, approves the kept commands and commits `Add <name>`
 A command that loads from another host is approved only when that host appears on the official source
 page, which must therefore be the project's own README or docs, never a third-party directory.
 """
-import datetime, html, json, os, re, subprocess, sys, urllib.request
+import datetime, html, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
@@ -17,22 +17,24 @@ _cache = {}
 
 
 def fetch(url):
-    headers = {"User-Agent": "awesome-ai-maintenance"}
+    """Page text, or "" if it cannot be read. GitHub pages go through `gh api`, which also works
+    behind the proxies of cloud sandboxes; everything else through curl."""
+    gh = None
     m = re.match(r"https://github\.com/([^/]+)/([^/#?]+?)/?$", url)
     if m:  # a repository's README
-        url = f"https://api.github.com/repos/{m[1]}/{m[2]}/readme"
-        headers["Accept"] = "application/vnd.github.raw"
-        if os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN"):
-            headers["Authorization"] = "Bearer " + (os.environ.get("GH_TOKEN") or os.environ["GITHUB_TOKEN"])
+        gh = f"repos/{m[1]}/{m[2]}/readme"
     m = re.match(r"https://github\.com/([^/]+)/([^/]+)/(?:blob|tree)/([^/]+)/(.+)", url)
-    if m:  # a file or folder in a repository
-        url = f"https://raw.githubusercontent.com/{m[1]}/{m[2]}/{m[3]}/{m[4]}"
-        if m[4].endswith("/") or "." not in m[4].split("/")[-1]:
-            url = url.rstrip("/") + "/README.md"
-    try:
-        return urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30).read().decode("utf-8", "replace")
-    except Exception:
-        return ""
+    if m:  # a file, or a folder's README
+        path = m[4].rstrip("/")
+        if "." not in path.split("/")[-1]:
+            path += "/README.md"
+        gh = f"repos/{m[1]}/{m[2]}/contents/{path}?ref={m[3]}"
+    if gh:
+        out = subprocess.run(["gh", "api", "-H", "Accept: application/vnd.github.raw", gh], capture_output=True, text=True)
+        if out.returncode == 0:
+            return out.stdout
+    out = subprocess.run(["curl", "-sfL", "--max-time", "30", "-A", "Mozilla/5.0 awesome-ai-maintenance", url], capture_output=True)
+    return out.stdout.decode("utf-8", "replace") if out.returncode == 0 else ""
 
 
 def page(url):

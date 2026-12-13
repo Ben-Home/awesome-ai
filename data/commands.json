@@ -871,6 +871,15 @@
         }
       ]
     },
+    "https://buildkite.com/docs/apis/mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http buildkite https://mcp.buildkite.com/mcp",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

@@ -6234,5 +6234,51 @@
       "pricing": "https://www.browserless.io/pricing"
     },
     "checked": "2026-12-13"
+  },
+  "https://buildkite.com/docs/apis/mcp-server": {
+    "summary": "The Buildkite MCP Server is Buildkite's open-source server that exposes Pipelines and Test Engine data to AI tools. Buildkite runs a remote version with OAuth sign-in and recommends it; a local version runs with an API access token. Tools cover pipelines, builds, jobs, log search and tailing, test results, clusters and queue insights, job diagnostics, package registries and organization usage. Tools are grouped into toolsets, and read-only and retry-only modes let teams give an agent narrow access, such as retrying infrastructure failures without broader build-write rights. It is built on the Buildkite REST API.",
+    "pricing": "The server is free and open source under the MIT license; it needs a Buildkite account, and Buildkite offers free and paid plans.",
+    "requirements": "A Buildkite organization and an MCP client that supports remote HTTP servers with OAuth, or the local binary or Docker image with an API token.",
+    "maker": "Buildkite",
+    "license": "MIT",
+    "highlights": [
+      "Hosted remote server with OAuth",
+      "Toolsets with read-only and retry-only modes",
+      "Log search and tailing for failed jobs",
+      "Test Engine results and job diagnostics",
+      "Local binary and Docker options"
+    ],
+    "useCases": [
+      "Finding out why a build failed and reading the relevant log lines",
+      "Retrying infrastructure failures from the editor",
+      "Checking queue wait times and agent capacity"
+    ],
+    "gettingStarted": [
+      "Add the remote server to Claude Code with the command on this page.",
+      "Complete the Buildkite OAuth sign-in when the server first connects.",
+      "Ask the agent to use Buildkite to explain the latest failed build on a pipeline.",
+      "Use a read-only toolset URL if the agent should not change builds."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "Windsurf",
+      "Zed",
+      "Goose",
+      "Amp"
+    ],
+    "limitations": [
+      "Remote server requests have their own rate limit.",
+      "Some tools need organization features such as Queue Insights or Job Diagnostics."
+    ],
+    "links": {
+      "website": "https://buildkite.com",
+      "github": "https://github.com/buildkite/buildkite-mcp-server",
+      "docs": "https://buildkite.com/docs/apis/mcp-server",
+      "pricing": "https://buildkite.com/pricing"
+    },
+    "checked": "2026-12-13"
   }
 }

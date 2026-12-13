@@ -416,6 +416,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Auth0 MCP](https://auth0.com/docs/get-started/auth0-mcp-server/configure-auth0-mcp) - Auth0's official server for managing apps, APIs, Actions, logs, users and roles in an Auth0 tenant. `Freemium`
   - Claude Code: `claude mcp add --transport http -s user auth0-management https://mcp.auth0.com/mcp/management`
   - npx: `npx @auth0/auth0-mcp-server init --client claude-code`
+- [Buildkite MCP Server](https://buildkite.com/docs/apis/mcp-server) - Buildkite's open-source server, hosted or local, for reading pipelines, builds, job logs and test results and retrying failed jobs from an agent. `Freemium`
+  - Claude Code: `claude mcp add --transport http buildkite https://mcp.buildkite.com/mcp`
 
 ### Databases & Data
 

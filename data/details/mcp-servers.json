@@ -6106,5 +6106,47 @@
       "pricing": "https://www.gitbook.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/antvis/mcp-server-chart": {
+    "summary": "MCP Server Chart is a TypeScript MCP server from AntV, the visualization team behind G2 and G6, that lets an agent generate charts from data. It offers more than 26 tools, one per chart type, covering area, bar, line, scatter, sankey, radar, treemap, word cloud, violin and venn charts as well as mind maps, flow diagrams, fishbone diagrams, network graphs, organization charts and spreadsheets or pivot tables. Charts are rendered by AntV's free hosted rendering service by default and returned as image URLs. Teams that need to keep data in-house can point the server at a private GPT-Vis-SSR deployment. It runs over stdio, SSE or Streamable HTTP and can disable individual tools through an environment variable.",
+    "pricing": "Free and open source under the MIT license; the default hosted rendering service is free to use.",
+    "requirements": "Node.js and an MCP client; optional private rendering service for offline or sensitive data.",
+    "maker": "AntV (Ant Group)",
+    "license": "MIT",
+    "highlights": [
+      "26+ chart and diagram tools",
+      "Stdio, SSE and Streamable HTTP transports",
+      "Private rendering through GPT-Vis-SSR",
+      "Tool filtering by environment variable",
+      "Companion chart-visualization skill"
+    ],
+    "useCases": [
+      "Turning query results into a chart during an analysis chat",
+      "Drawing flowcharts, mind maps and org charts from a description",
+      "Adding charts to generated reports"
+    ],
+    "gettingStarted": [
+      "Add the server to your MCP client config so it runs the npm package with npx.",
+      "Give the agent a small dataset and ask for a specific chart type.",
+      "Set a private rendering URL if your data must not leave your network.",
+      "Disable chart tools you do not need to keep the tool list short."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Cline",
+      "Dify"
+    ],
+    "limitations": [
+      "By default chart data is sent to AntV's hosted rendering service.",
+      "The map tools rely on AMap and only support locations within China."
+    ],
+    "links": {
+      "github": "https://github.com/antvis/mcp-server-chart",
+      "website": "https://antv.antgroup.com"
+    },
+    "checked": "2026-12-13"
   }
 }

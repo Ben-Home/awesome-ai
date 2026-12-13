@@ -1017,6 +1017,15 @@
         }
       ]
     },
+    "https://github.com/antvis/mcp-server-chart": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g @antv/mcp-server-chart",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://github.com/awslabs/mcp": {
       "commands": [
         {

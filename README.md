@@ -454,6 +454,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Snowflake-managed MCP Server](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp) - Snowflake's official hosted server that exposes Cortex Agents, Cortex Analyst, Cortex Search and SQL as tools. `Paid`
 - [Jupyter MCP Server](https://github.com/datalayer/jupyter-mcp-server) - Datalayer's server that lets agents edit and run Jupyter notebook cells in real time. `OSS`
   - Claude Code: `claude mcp add datalayer --transport http https://mcp.datalayer.run/mcp`
+- [AntV MCP Server Chart](https://github.com/antvis/mcp-server-chart) - AntV's server that turns data into 26+ chart types, from line and sankey charts to mind maps, flow diagrams and pivot tables. `OSS`
+  - npm: `npm install -g @antv/mcp-server-chart`
 
 ### Cloud & Infrastructure
 

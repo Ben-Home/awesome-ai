@@ -1,0 +1,36 @@
+name: Post release to X
+
+# Every published release (the weekly update) is announced on X:
+# the release title, then the changelog link. Needs four repository secrets from an
+# X developer app with read and write access: X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET.
+# Without them the job posts nothing and succeeds.
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Post
+        env:
+          TITLE: ${{ github.event.release.name }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: |
+          text="${TITLE#*: }
+
+          https://awesome-ai.yusufstar.com/changelog"
+          node scripts/post-to-x.mjs "$text"

@@ -15,7 +15,7 @@ This list stays valuable only if it is fresh. The routine below is written so a 
 6. **Log.** Add a dated entry at the top of [CHANGELOG.md](CHANGELOG.md): what was added, removed or changed, grouped by category. Update the "Last updated" date and the entry and command counts at the top of the README (the site build prints them in `site/out/data.json`).
 7. **Check.** `node scripts/commands.mjs check` must report 0 waiting and 0 errors, `node scripts/commands.test.mjs` must pass, and `npm run build` in `site/` must succeed.
 8. **Commit and push** the log as `Weekly update YYYY-MM-DD`. Commits carry no AI attribution (no `Co-Authored-By`, no "Generated with" lines).
-9. **Release.** Publish a GitHub release named after the date (`gh release create YYYY-MM-DD --notes-file <that day's CHANGELOG section>`), so people who watch releases get the update.
+9. **Release.** Publish a GitHub release named after the date: `gh release create YYYY-MM-DD --title "YYYY-MM-DD: <summary>" --notes-file <that day's CHANGELOG section>`. The summary after the date is posted to X as it is (`.github/workflows/post-to-x.yml`), so write it as one English sentence under 220 characters that names the count and two or three standout additions, for example `14 new MCP servers and skills this week, including Stripe MCP, Linear MCP and the Remotion skill.` No hashtags, no emoji.
 
 Aim for 10–30 good additions a week. A short list of good tools beats a long list of everything.
 

@@ -2141,6 +2141,25 @@
         }
       ]
     },
+    "https://github.com/databricks/databricks-agent-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add databricks/databricks-agent-skills",
+          "approved": "2026-12-13"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install databricks@databricks-agent-skills",
+          "approved": "2026-12-13"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add databricks/databricks-agent-skills",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

@@ -723,6 +723,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Gemini CLI: `gemini extensions install https://github.com/microsoft/azure-skills`
 - [ClickHouse Agent Skills](https://github.com/ClickHouse/agent-skills) - ClickHouse's official skills with impact-ranked rules for schema design, queries and ingestion, an architecture advisor and chDB guidance. `OSS`
   - npx: `npx skills add clickhouse/agent-skills`
+- [Databricks Agent Skills](https://github.com/databricks/databricks-agent-skills) - Databricks' skills and plugins for building apps, jobs and pipelines, Lakebase, Model Serving and Declarative Automation Bundles. `Free`
+  - Claude Code: `/plugin marketplace add databricks/databricks-agent-skills`
+  - Claude Code: `/plugin install databricks@databricks-agent-skills`
+  - Codex: `codex plugin marketplace add databricks/databricks-agent-skills`
 
 ### Skill Managers & Directories
 

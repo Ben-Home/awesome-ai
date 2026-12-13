@@ -3256,5 +3256,46 @@
       "docs": "https://clickhouse.com/docs"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/databricks/databricks-agent-skills": {
+    "summary": "Databricks Agent Skills holds the skills and agent plugins of Databricks AI Tools. The skills give coding agents Databricks-specific guidance for the Databricks CLI, building Databricks Apps, Lakeflow jobs and data pipelines, working with Lakebase and Model Serving, and deploying resources with Declarative Automation Bundles. They can be installed through the Databricks CLI, which detects your agents and also offers experimental skills, or through the Claude Code, Codex, Cursor and Copilot plugin marketplaces. Databricks recommends using them alongside its managed MCP servers.",
+    "pricing": "Free to use under the Databricks License; the work they guide runs on a Databricks workspace billed by Databricks.",
+    "requirements": "A Databricks workspace and an agent that supports skills or plugins; the Databricks CLI for the canonical install.",
+    "maker": "Databricks",
+    "license": "Databricks License",
+    "highlights": [
+      "Skills for Apps, jobs, pipelines and Lakebase",
+      "Model Serving and Bundles guidance",
+      "Install via the Databricks CLI or plugin marketplaces",
+      "Stable and experimental skill tracks",
+      "Hooks and commands where supported"
+    ],
+    "useCases": [
+      "Building and deploying a Databricks App from a coding agent",
+      "Writing a Lakeflow pipeline with Databricks conventions",
+      "Deploying resources with Declarative Automation Bundles"
+    ],
+    "gettingStarted": [
+      "Install with the Databricks CLI's AI tools command, or add the marketplace in Claude Code or Codex.",
+      "Sign in to your Databricks workspace with the CLI.",
+      "Ask the agent to scaffold a Databricks App or job.",
+      "Add Databricks managed MCP servers for live data access."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "The Databricks License is not an open-source license.",
+      "Plugin installs include only the stable skills."
+    ],
+    "links": {
+      "website": "https://www.databricks.com",
+      "github": "https://github.com/databricks/databricks-agent-skills",
+      "docs": "https://docs.databricks.com/agent-skills/"
+    },
+    "checked": "2026-12-13"
   }
 }

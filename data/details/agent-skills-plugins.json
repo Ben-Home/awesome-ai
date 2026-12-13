@@ -3173,5 +3173,48 @@
       "github": "https://github.com/antvis/chart-visualization-skills"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/microsoft/azure-skills": {
+    "summary": "The Azure Skills Plugin is Microsoft's packaged set of Azure skills plus MCP configuration for coding agents. The skills give workflows, decision trees and guardrails for preparing, validating, deploying and upgrading apps, diagnostics and monitoring, compliance, quotas, cost, compute choices, migration, storage, messaging, RBAC, Entra app registration and Microsoft Foundry. The plugin wires in the Azure MCP Server for live actions across 40+ Azure services and Foundry MCP for model and agent work. One plugin installs across GitHub Copilot, Claude Code, Codex, Gemini CLI and other hosts.",
+    "pricing": "Free and open source under the MIT license; using it acts on Azure resources billed to your subscription.",
+    "requirements": "An Azure subscription, Node.js 18 or later, the Azure CLI signed in, and the Azure Developer CLI for deployment workflows.",
+    "maker": "Microsoft",
+    "license": "MIT",
+    "highlights": [
+      "Skills for deploy, diagnostics, cost and RBAC",
+      "Bundles the Azure MCP Server and Foundry MCP",
+      "Installs on several agent hosts",
+      "In the official Claude Code plugin directory",
+      "Guardrails before deployment"
+    ],
+    "useCases": [
+      "Deciding which Azure service fits an app and deploying it",
+      "Diagnosing a failing Azure resource from the editor",
+      "Estimating and reducing Azure cost"
+    ],
+    "gettingStarted": [
+      "Sign in with the Azure CLI and, for deployments, the Azure Developer CLI.",
+      "Install the plugin in your agent with the command on this page.",
+      "Ask the agent to prepare your app for Azure and review its plan.",
+      "Let it validate before it deploys."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "VS Code",
+      "Cursor",
+      "OpenCode"
+    ],
+    "limitations": [
+      "Actions run against real Azure resources and can incur cost.",
+      "Requires several local CLIs to be installed and signed in."
+    ],
+    "links": {
+      "website": "https://microsoft.github.io/azure-skills/",
+      "github": "https://github.com/microsoft/azure-skills"
+    },
+    "checked": "2026-12-13"
   }
 }

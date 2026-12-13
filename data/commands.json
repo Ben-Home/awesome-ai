@@ -2095,6 +2095,25 @@
         }
       ]
     },
+    "https://github.com/microsoft/azure-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install azure@claude-plugins-official",
+          "approved": "2026-12-13"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add microsoft/azure-skills",
+          "approved": "2026-12-13"
+        },
+        {
+          "label": "Gemini CLI",
+          "command": "gemini extensions install https://github.com/microsoft/azure-skills",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

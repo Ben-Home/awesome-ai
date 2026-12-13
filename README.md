@@ -713,6 +713,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [AntV Chart Visualization Skills](https://github.com/antvis/chart-visualization-skills) - AntV's skills for picking and generating charts, G2 charts, G6 graphs, X6 diagram editors, infographics and narrative text visualizations. `OSS`
   - npx: `npx skills add antvis/chart-visualization-skills`
   - Claude Code: `/plugin marketplace add antvis/chart-visualization-skills`
+- [Azure Skills Plugin](https://github.com/microsoft/azure-skills) - Microsoft's plugin of Azure skills for preparing, validating and deploying apps, diagnostics, cost and RBAC, wired to the Azure MCP Server and Foundry MCP. `OSS`
+  - Claude Code: `/plugin install azure@claude-plugins-official`
+  - Codex: `codex plugin marketplace add microsoft/azure-skills`
+  - Gemini CLI: `gemini extensions install https://github.com/microsoft/azure-skills`
 
 ### Skill Managers & Directories
 

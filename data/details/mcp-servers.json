@@ -6414,5 +6414,47 @@
       "pricing": "https://www.localstack.cloud/pricing"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/rootlyhq/rootly-mcp-server": {
+    "summary": "The Rootly MCP Server connects AI clients to the Rootly incident management API. Rootly hosts it over Streamable HTTP with OAuth sign-in, and a Code Mode endpoint is also offered. Its tools cover incidents, action items and retrospectives, alerts and routing, on-call schedules and escalation policies, workflows, the service catalog, status pages, users, audit logs and Rootly's AI SRE investigations. Because the full tool surface is large, tools are grouped into toolsets such as core, oncall and alerts so a client loads only what it needs. The server is open source and can also be self-hosted with uvx or Docker.",
+    "pricing": "The server is open source under Apache 2.0; it requires a Rootly account, which is a paid product.",
+    "requirements": "A Rootly account and an MCP client that supports remote HTTP servers with OAuth, or an API token.",
+    "maker": "Rootly",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Hosted Streamable HTTP server with OAuth",
+      "Toolsets to limit context use",
+      "Incidents, alerts, on-call and workflows",
+      "AI SRE investigation tools",
+      "Self-hostable with uvx or Docker"
+    ],
+    "useCases": [
+      "Checking who is on call and paging them during an incident",
+      "Updating an incident and its action items from the editor",
+      "Investigating an alert alongside the code that caused it"
+    ],
+    "gettingStarted": [
+      "Add the hosted server to Claude Code with the command on this page.",
+      "Sign in to Rootly when the OAuth prompt appears.",
+      "Load only the core toolset unless you need more.",
+      "Ask the agent for open incidents and who is on call."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf",
+      "Codex",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Loading every toolset uses a large amount of model context.",
+      "SSE transport was removed in favor of Streamable HTTP."
+    ],
+    "links": {
+      "website": "https://rootly.com",
+      "github": "https://github.com/rootlyhq/rootly-mcp-server",
+      "docs": "https://docs.rootly.com/integrations/mcp-server"
+    },
+    "checked": "2026-12-13"
   }
 }

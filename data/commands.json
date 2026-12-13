@@ -1331,6 +1331,18 @@
         }
       ]
     },
+    "https://github.com/rootlyhq/rootly-mcp-server": {
+      "hosts": [
+        "rootly.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http rootly https://mcp.rootly.com/mcp",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {

@@ -526,6 +526,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Codex: `codex mcp add globalping --url https://mcp.globalping.dev/mcp`
 - [LocalStack MCP Server](https://github.com/localstack/localstack-mcp-server) - LocalStack's server that lets an agent run the local AWS, Azure and Snowflake emulators, deploy CDK, Terraform and SAM projects, analyze IAM denials and inject chaos faults. `Freemium`
   - npx: `npx -y @localstack/localstack-mcp-server init`
+- [Rootly MCP Server](https://github.com/rootlyhq/rootly-mcp-server) - Rootly's hosted server for incidents, alerts, on-call schedules, workflows, status pages and AI SRE investigations, split into toolsets to save context. `Paid`
+  - Claude Code: `claude mcp add --transport http rootly https://mcp.rootly.com/mcp`
 
 ### Productivity & Knowledge
 

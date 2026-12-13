@@ -1,0 +1,29 @@
+name: Publish to MCP Registry
+
+# Publishes server.json (the list's own MCP server) to the official MCP Registry
+# as io.github.YusufStar/awesome-ai. GitHub OIDC proves the namespace, so no secret is needed.
+# Bump "version" in server.json to publish a change; the registry refuses a version twice.
+
+on:
+  push:
+    branches: [main]
+    paths: [server.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install mcp-publisher
+        run: curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.26/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
+
+      - name: Publish
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

@@ -14,6 +14,7 @@ This list stays valuable only if it is fresh. The routine below is written so a 
 5. **Log.** Add a dated entry at the top of [CHANGELOG.md](CHANGELOG.md): what was added, removed or changed, in one line each. Update the "Last updated" date in the README.
 6. **Approve setup commands.** Run `node scripts/commands.mjs check`. For every command it lists as waiting: open the project's own docs or README, confirm the command is there word for word, then run `node scripts/commands.mjs approve "<entry name>"`. See the rules below.
 7. **Commit** with the message `Weekly update YYYY-MM-DD`.
+8. **Release.** Push, then publish a GitHub release named after the date (`gh release create YYYY-MM-DD --notes-file <that day's CHANGELOG section>`), so people who watch releases get the update.
 
 Limit a weekly update to the best ~3–10 additions. A short list of good tools beats a long list of everything.
 

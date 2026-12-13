@@ -12,6 +12,7 @@
 [![Stars](https://img.shields.io/github/stars/YusufStar/awesome-ai?style=flat-square&color=f59e0b)](https://github.com/YusufStar/awesome-ai/stargazers)
 [![Sponsors](https://img.shields.io/github/sponsors/YusufStar?style=flat-square&color=ea4aaa&label=sponsors)](https://github.com/sponsors/YusufStar)
 [![License: CC0](https://img.shields.io/badge/license-CC0-64748b?style=flat-square)](LICENSE)
+[![mcptry](https://mcptry.com/badge/io.github.YusufStar/awesome-ai)](https://mcptry.com/servers/io.github.YusufStar/awesome-ai)
 
 [🌐 **Browse the website**](https://awesome-ai.yusufstar.com) · [🔌 Connect your AI](#-use-this-list-from-your-ai) · [📰 Changelog](CHANGELOG.md) · [🤝 Contribute](CONTRIBUTING.md) · [💖 Sponsor](https://github.com/sponsors/YusufStar)
 

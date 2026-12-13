@@ -91,7 +91,7 @@ export default function Home() {
             </a>
           </div>
 
-          <div className="rise mx-auto mt-14 max-w-3xl" style={{ ["--i" as string]: 4 }}>
+          <div className="rise mx-auto mt-14 max-w-4xl" style={{ ["--i" as string]: 4 }}>
             <QuickSetup clients={mcpInstall} tools={["find_skills", "find_mcp_servers", "search_tools", "get_tool"]} />
           </div>
 

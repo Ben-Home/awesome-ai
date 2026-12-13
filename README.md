@@ -1477,6 +1477,12 @@ Keeping every entry and setup command checked takes time each week. If the list 
 
 Sponsorship never buys a place on the list or a better position in it. Sponsors are named only in this section.
 
+<!-- SPONSORS:START -->
+
+_Be the first: your name or logo goes here._
+
+<!-- SPONSORS:END -->
+
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)

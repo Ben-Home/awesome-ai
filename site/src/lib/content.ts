@@ -220,6 +220,13 @@ export const getTool = (category: string, slug: string) =>
     .find((t) => t.slug === slug);
 export const getLastUpdated = () => data().updated;
 
+export type Sponsor = { login: string; name: string; url: string; avatar: string; level: "sponsor" | "backer" };
+
+// Written by scripts/sponsors.mjs; only the $100 tier ("sponsor") is shown on the site.
+export function getSponsors(): Sponsor[] {
+  return (JSON.parse(read("data/sponsors.json")) as Sponsor[]).filter((s) => s.level === "sponsor");
+}
+
 export function getChangelog(): ChangelogEntry[] {
   const entries: ChangelogEntry[] = [];
   for (const raw of read("CHANGELOG.md").split(/\r?\n/)) {

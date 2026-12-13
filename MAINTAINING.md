@@ -1,23 +1,57 @@
 # Maintaining
 
-This list stays valuable only if it is fresh. The routine below is written so a person **or a scheduled agent** can run it the same way every time.
+This list stays valuable only if it is fresh. The routine below is written so a person **or a scheduled agent** can run it the same way every time, twice a week.
 
-## Weekly (every Monday)
+## Scheduled run (every Monday and Thursday)
 
-1. **Triage.** Read open issues and pull requests. Merge valid additions that follow [CONTRIBUTING.md](CONTRIBUTING.md); fix or close broken-link issues opened by the link checker.
-2. **Discover.** Look for new tools in each section's area. MCP servers and agent skills grow fastest, so search them every week:
+A Claude Desktop scheduled task runs this on the maintainer's Mac, in this folder, at 10:00 (Europe/Istanbul) every Monday and Thursday. Its prompt is in "Scheduled task setup" below. A person can run the same steps by hand.
+
+1. **Sync.** `git pull --ff-only`. Stop and report if the working tree is not clean or the pull fails.
+2. **Triage.** Read open issues and pull requests (`gh issue list`, `gh pr list`).
+   - Broken-link issues from the link checker: fix the link (or remove a dead entry) and close the issue with a comment saying what changed.
+   - Tool suggestions: if the tool meets the "Pick" rules, add it in step 5 and close the issue with a comment; if not, leave it open and list it in the report.
+   - Pull requests: never merge or close them. List each with a recommendation in the report.
+3. **Sponsors.** Run `node scripts/sponsors.mjs`. It reads the active sponsorships and rewrites `data/sponsors.json` and the README's Sponsors section, so each sponsor gets what the tier promises:
+
+   | Tier | What the sponsor gets | Who delivers it |
+   |---|---|---|
+   | $5 a month | Sponsor badge on their GitHub profile | GitHub |
+   | $10 one time | Name and link in the README for 31 days | `sponsors.mjs` |
+   | $25 a month | Name and link in the README | `sponsors.mjs` |
+   | $100 a month | Logo and link in the README and on the website | `sponsors.mjs` and the site build |
+
+   Private sponsorships are never listed. If it changed anything, commit `Update sponsors`. If it fails with a scope error, the maintainer must run `gh auth refresh -h github.com -s read:user` once; skip the step and say so in the report.
+4. **Discover.** Look for new tools in each section's area. MCP servers and agent skills grow fastest, so search them on every run:
    - **MCP servers:** new entries in [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) and [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers), the [official MCP Registry](https://registry.modelcontextprotocol.io), and vendor announcements of official servers.
    - **Skills and plugins:** `gh search repos --topic agent-skills --sort stars`, the same for `claude-skills` and `claude-code-plugin`, [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official), and official skill repositories from companies whose products are on the list.
    - Everything else: GitHub Trending, Hugging Face trending models and spaces, Hacker News front page, product changelogs of listed tools, and r/LocalLLaMA, r/StableDiffusion, r/ClaudeAI, r/ChatGPTCoding, r/aivideo, r/gamedev, r/aigamedev.
-3. **Pick.** An entry must be official or open source, maintained (commits in the last 3 months, not archived, not marked deprecated in its README) and actually used. As a rule of thumb for open-source projects: about 1,000 GitHub stars, or fewer if it is the vendor's own. Skip thin wrappers around a listed tool, demos presented as products, and anything that handles money or credentials without a clearly identified operator.
-4. **Research and add.** For each pick, read its own README, docs and pricing page, then write an entry file (see "Entry files" below) and run `python3 scripts/add-entry.py <files>`. It keeps only setup commands it finds word for word on their source page, runs the lint, approves what passed and makes one commit per entry (`Add <name>`). Fix and re-run any entry it refuses.
-5. **Prune.** Re-check entries whose status is uncertain: company pivoted or shut down, repo archived, license changed. Remove or update them (README line, `data/details` key and approved commands). Never keep an entry you could not verify.
-6. **Log.** Add a dated entry at the top of [CHANGELOG.md](CHANGELOG.md): what was added, removed or changed, grouped by category. Update the "Last updated" date and the entry and command counts at the top of the README (the site build prints them in `site/out/data.json`).
-7. **Check.** `node scripts/commands.mjs check` must report 0 waiting and 0 errors, `node scripts/commands.test.mjs` must pass, and `npm run build` in `site/` must succeed.
-8. **Commit and push** the log as `Weekly update YYYY-MM-DD`. Commits carry no AI attribution (no `Co-Authored-By`, no "Generated with" lines).
-9. **Release.** Publish a GitHub release named after the date: `gh release create YYYY-MM-DD --title "YYYY-MM-DD: <summary>" --notes-file <that day's CHANGELOG section>`. The summary after the date is posted to X as it is (`.github/workflows/post-to-x.yml`), so write it as one English sentence under 220 characters that names the count and two or three standout additions, for example `14 new MCP servers and skills this week, including Stripe MCP, Linear MCP and the Remotion skill.` No hashtags, no emoji.
+5. **Pick and add.** An entry must be official or open source, maintained (commits in the last 3 months, not archived, not marked deprecated in its README) and actually used. As a rule of thumb for open-source projects: about 1,000 GitHub stars, or fewer if it is the vendor's own. Skip thin wrappers around a listed tool, demos presented as products, and anything that handles money or credentials without a clearly identified operator. Check it is not already listed (search README.md by URL and by name).
+   For each pick, read its own README, docs and pricing page, write an entry file (see "Entry files" below) outside the repo and run `python3 scripts/add-entry.py <files>`. It keeps only setup commands it finds word for word on their source page, runs the lint, approves what passed and makes one commit per entry (`Add <name>`). Fix and re-run any entry it refuses. Aim for 5-15 good additions per run.
+6. **Prune.** Re-check a few entries whose status is uncertain: company pivoted or shut down, repo archived, license changed. Remove or update them (README line, `data/details` key and approved commands). Never keep an entry you could not verify.
+7. **Log.** Add a dated section at the top of [CHANGELOG.md](CHANGELOG.md): what was added, removed or changed, grouped by category. Update the "Last updated" date and the entry and command counts at the top of the README (the site build prints them in `site/out/data.json`).
+8. **Check.** `node scripts/commands.mjs check` must report 0 waiting and 0 errors; `node scripts/commands.test.mjs`, `node scripts/sponsors.mjs --test` must pass; `npm ci && npm run build` in `site/` must succeed. Do not push if any fails.
+9. **Commit and push** the log as `Update YYYY-MM-DD` straight to `main`. Commits carry no AI attribution (no `Co-Authored-By`, no "Generated with" lines, no mention of Claude); check with `git log origin/main..HEAD --format=%B | grep -i -E 'claude|anthropic|co-authored'`, which must print nothing. Cloudflare deploys the site about two minutes after the push.
+10. **Release.** If entries were added, publish a GitHub release named after the date: `gh release create YYYY-MM-DD --title "YYYY-MM-DD: <one sentence naming the count and two or three standout additions>" --notes-file <that day's CHANGELOG section>`.
+11. **Verify live.** After the deploy, `curl -s https://awesome-ai.yusufstar.com/data.json` must show the new count, and an MCP `tools/call` of `search_tools` on `https://awesome-ai.yusufstar.com/mcp` must find one of today's additions.
+12. **Report.** End with a short summary: entries added (name and section), skipped and why, sponsors listed, issues closed, open pull requests with a recommendation, check results, pushed commit range, release URL.
 
-Aim for 10–30 good additions a week. A short list of good tools beats a long list of everything.
+### Scheduled task setup
+
+Create it in Claude Desktop: **Code → Scheduled tasks → New task**.
+
+| Field | Value |
+|---|---|
+| Name | Awesome AI update |
+| Folder | `/Users/yusufstar/Desktop/awesome-ai` |
+| Schedule | Weekly, Monday and Thursday, 10:00 |
+| Prompt | below |
+
+```text
+Run the "Scheduled run" routine in MAINTAINING.md for this repository, every step in order, and end with the report from step 12.
+Never add AI attribution to commits. Never merge or close pull requests. Never approve a setup command you did not read on the project's official page in this run.
+```
+
+The repository's `.claude/settings.json` turns off commit attribution. Which tools the task may run without asking (git, gh, node, npm, python3, curl, web fetch and search) is the maintainer's choice in the task's permission settings; on the first run, watch which prompts it raises and allow those. The Mac must be awake at 10:00; a missed run starts when the Mac wakes.
 
 ### Entry files
 

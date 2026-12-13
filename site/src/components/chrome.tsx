@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { groupCategories } from "@/lib/categories";
-import { formatDate, getCategories, getLastUpdated } from "@/lib/content";
+import { formatDate, getCategories, getLastUpdated, getSponsors } from "@/lib/content";
 import { repoUrl, site } from "@/lib/site";
 import { CommandPalette } from "./command-palette";
 import { GitHubIcon } from "./github-icon";
@@ -138,6 +138,25 @@ export function StarCta({ id }: { id?: string }) {
           Sponsor
         </a>
       </div>
+      <Sponsors />
     </section>
+  );
+}
+
+function Sponsors() {
+  const sponsors = getSponsors();
+  if (!sponsors.length) return null;
+  return (
+    <div className="mt-10">
+      <p className="text-xs uppercase tracking-wider text-muted">Sponsored by</p>
+      <div className="mt-4 flex flex-wrap items-center justify-center gap-4">
+        {sponsors.map((s) => (
+          <a key={s.login} href={s.url} title={s.name} rel="sponsored noopener">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={s.avatar} alt={s.name} width={48} height={48} className="size-12 rounded-full border border-line" />
+          </a>
+        ))}
+      </div>
+    </div>
   );
 }

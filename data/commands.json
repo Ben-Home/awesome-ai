@@ -2064,6 +2064,20 @@
         }
       ]
     },
+    "https://github.com/antvis/chart-visualization-skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add antvis/chart-visualization-skills",
+          "approved": "2026-12-13"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add antvis/chart-visualization-skills",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

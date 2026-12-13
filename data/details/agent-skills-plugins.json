@@ -3136,5 +3136,42 @@
       "For setting up Sentry in your own project, Sentry points to a separate repository, sentry-for-ai."
     ],
     "checked": "2026-12-12"
+  },
+  "https://github.com/antvis/chart-visualization-skills": {
+    "summary": "AntV Chart Visualization Skills is AntV's collection of Agent Skills for data visualization. The chart-visualization skill chooses a suitable chart type from 25+ options and generates the chart from your data. Further skills write code for AntV's G2 charting library, G6 graph visualization and X6 diagram editors, build infographics, render GPT-Vis charts, produce T8 narrative text visualizations and look up icons. It pairs with AntV's MCP Server Chart.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "An agent that supports Agent Skills, such as Claude Code.",
+    "maker": "AntV (Ant Group)",
+    "license": "MIT",
+    "highlights": [
+      "Automatic chart type selection",
+      "Skills for G2, G6 and X6 code",
+      "Infographic and narrative text skills",
+      "Icon retrieval skill",
+      "Pairs with MCP Server Chart"
+    ],
+    "useCases": [
+      "Turning a dataset into the right chart without choosing the type",
+      "Writing G2 or G6 code for a web app",
+      "Building an infographic from a summary"
+    ],
+    "gettingStarted": [
+      "Install the skills with the npx command or add the plugin marketplace in Claude Code.",
+      "Give the agent your data or describe the chart you want.",
+      "Ask for G2 or G6 code when you need it in your own app."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Chart rendering through the skill may use AntV's hosted service."
+    ],
+    "links": {
+      "website": "https://antv.antgroup.com",
+      "github": "https://github.com/antvis/chart-visualization-skills"
+    },
+    "checked": "2026-12-13"
   }
 }

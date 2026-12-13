@@ -707,6 +707,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude plugin marketplace add getsentry/skills`
   - Claude Code: `claude plugin install sentry-skills@sentry-skills`
   - npx: `npx skills add getsentry/skills`
+- [AntV Chart Visualization Skills](https://github.com/antvis/chart-visualization-skills) - AntV's skills for picking and generating charts, G2 charts, G6 graphs, X6 diagram editors, infographics and narrative text visualizations. `OSS`
+  - npx: `npx skills add antvis/chart-visualization-skills`
+  - Claude Code: `/plugin marketplace add antvis/chart-visualization-skills`
 
 ### Skill Managers & Directories
 

@@ -4,14 +4,14 @@ This list stays valuable only if it is fresh. The routine below is written so a 
 
 ## Scheduled run (every Monday and Thursday)
 
-A Claude Desktop scheduled task runs this on the maintainer's Mac, in this folder, at 10:00 (Europe/Istanbul) every Monday and Thursday. Its prompt is in "Scheduled task setup" below. A person can run the same steps by hand.
+A cloud scheduled task (Claude Code on the web, "Awesome AI update (Mon/Thu)") runs this at 10:00 (Europe/Istanbul) every Monday and Thursday on a fresh clone. Its prompt is in "Scheduled task setup" below. A person can run the same steps by hand.
 
 1. **Sync.** `git pull --ff-only`. Stop and report if the working tree is not clean or the pull fails.
 2. **Triage.** Read open issues and pull requests (`gh issue list`, `gh pr list`).
    - Broken-link issues from the link checker: fix the link (or remove a dead entry) and close the issue with a comment saying what changed.
    - Tool suggestions: if the tool meets the "Pick" rules, add it in step 5 and close the issue with a comment; if not, leave it open and list it in the report.
    - Pull requests: never merge or close them. List each with a recommendation in the report.
-3. **Sponsors.** Run `node scripts/sponsors.mjs`. It reads the active sponsorships and rewrites `data/sponsors.json` and the README's Sponsors section, so each sponsor gets what the tier promises:
+3. **Sponsors.** `.github/workflows/sponsors.yml` runs `node scripts/sponsors.mjs` every Monday and Thursday at 09:00, an hour before this routine. It reads the active sponsorships and rewrites `data/sponsors.json` and the README's Sponsors section, so each sponsor gets what the tier promises:
 
    | Tier | What the sponsor gets | Who delivers it |
    |---|---|---|
@@ -20,7 +20,7 @@ A Claude Desktop scheduled task runs this on the maintainer's Mac, in this folde
    | $25 a month | Name and link in the README | `sponsors.mjs` |
    | $100 a month | Logo and link in the README and on the website | `sponsors.mjs` and the site build |
 
-   Private sponsorships are never listed. If it changed anything, commit `Update sponsors`. If it fails with a scope error, the maintainer must run `gh auth refresh -h github.com -s read:user` once; skip the step and say so in the report.
+   Private sponsorships are never listed. Check its last run with `gh run list --workflow sponsors.yml --limit 1` and report a failure. It needs the repository secret `SPONSORS_TOKEN` (a classic token with only the `read:user` scope); without it the job skips, and the report should say so.
 4. **Discover.** Look for new tools in each section's area. MCP servers and agent skills grow fastest, so search them on every run:
    - **MCP servers:** new entries in [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) and [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers), the [official MCP Registry](https://registry.modelcontextprotocol.io), and vendor announcements of official servers.
    - **Skills and plugins:** `gh search repos --topic agent-skills --sort stars`, the same for `claude-skills` and `claude-code-plugin`, [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official), and official skill repositories from companies whose products are on the list.
@@ -37,21 +37,15 @@ A Claude Desktop scheduled task runs this on the maintainer's Mac, in this folde
 
 ### Scheduled task setup
 
-Create it in Claude Desktop: **Code → Scheduled tasks → New task**.
-
-| Field | Value |
-|---|---|
-| Name | Awesome AI update |
-| Folder | `/Users/yusufstar/Desktop/awesome-ai` |
-| Schedule | Weekly, Monday and Thursday, 10:00 |
-| Prompt | below |
+The task lives at claude.ai/code/routines ("Awesome AI update (Mon/Thu)"), on the repository `YusufStar/awesome-ai`, with the schedule `CRON_TZ=Europe/Istanbul 0 10 * * 1,4` and no connectors. Its prompt:
 
 ```text
-Run the "Scheduled run" routine in MAINTAINING.md for this repository, every step in order, and end with the report from step 12.
-Never add AI attribution to commits. Never merge or close pull requests. Never approve a setup command you did not read on the project's official page in this run.
+You maintain Awesome AI (github.com/YusufStar/awesome-ai). Run the "Scheduled run" routine in MAINTAINING.md for this repository, every step in order, and end with the report from step 12. Read MAINTAINING.md, CONTRIBUTING.md and scripts/add-entry.py before you start.
+Before the first commit set git user.name "Yusuf yıldız" and user.email "107367817+YusufStar@users.noreply.github.com". No AI attribution in commits. Push straight to main. Never merge or close pull requests. Never approve a setup command you did not read on the project's official page in this run.
+If gh is not authenticated, skip triage and the release and say so. If pushing to main is refused, stop and report the exact error.
 ```
 
-The repository's `.claude/settings.json` turns off commit attribution. Which tools the task may run without asking (git, gh, node, npm, python3, curl, web fetch and search) is the maintainer's choice in the task's permission settings; on the first run, watch which prompts it raises and allow those. The Mac must be awake at 10:00; a missed run starts when the Mac wakes.
+To run the same routine from Claude Desktop instead (on this Mac, in `/Users/yusufstar/Desktop/awesome-ai`), create a scheduled task there with the same prompt and schedule, and disable the cloud one so they do not both run. The repository's `.claude/settings.json` turns off commit attribution for local runs.
 
 ### Entry files
 

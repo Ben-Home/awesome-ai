@@ -181,6 +181,7 @@ AI for writing, meetings, notes, presentations and translation.
 - [Notion AI](https://www.notion.com/product/ai) - AI search, writing, analysis and agents built into the Notion workspace. `Paid`
 - [Gamma](https://gamma.app) - Generates presentations, documents and web pages from a text prompt. `Freemium`
 - [Genspark](https://www.genspark.ai) - All-in-one AI workspace that produces slides, docs, sheets, images and research with agents. `Freemium`
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop workspace that coordinates specialist agents to produce reports, editable presentations and other project deliverables. `OSS`
 
 ### Meetings, Notes & Transcription
 

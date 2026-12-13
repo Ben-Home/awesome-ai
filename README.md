@@ -721,6 +721,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin install azure@claude-plugins-official`
   - Codex: `codex plugin marketplace add microsoft/azure-skills`
   - Gemini CLI: `gemini extensions install https://github.com/microsoft/azure-skills`
+- [ClickHouse Agent Skills](https://github.com/ClickHouse/agent-skills) - ClickHouse's official skills with impact-ranked rules for schema design, queries and ingestion, an architecture advisor and chDB guidance. `OSS`
+  - npx: `npx skills add clickhouse/agent-skills`
 
 ### Skill Managers & Directories
 

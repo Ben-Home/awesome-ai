@@ -2132,6 +2132,15 @@
         }
       ]
     },
+    "https://github.com/ClickHouse/agent-skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add clickhouse/agent-skills",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

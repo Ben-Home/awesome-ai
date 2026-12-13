@@ -3216,5 +3216,45 @@
       "github": "https://github.com/microsoft/azure-skills"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/ClickHouse/agent-skills": {
+    "summary": "ClickHouse Agent Skills is ClickHouse's official set of Agent Skills for working with ClickHouse and chDB, its in-process Python engine. The best-practices skill holds 36 rules ranked by impact, covering primary keys, data types, joins, insert batching, mutations, partitioning, secondary and text indices, materialized views and safe agent connectivity. An architecture advisor and chDB skills cover system design and Python use. The skills follow the agentskills.io specification and apply to open-source ClickHouse and ClickHouse Cloud.",
+    "pricing": "Free and open source under Apache 2.0.",
+    "requirements": "An agent that supports Agent Skills, such as Claude Code, Cursor or Copilot.",
+    "maker": "ClickHouse",
+    "license": "Apache-2.0",
+    "highlights": [
+      "36 best-practice rules ranked by impact",
+      "Architecture advisor skill",
+      "chDB guidance for Python",
+      "Works with ClickHouse Cloud and self-hosted",
+      "Installable with clickhousectl"
+    ],
+    "useCases": [
+      "Designing a ClickHouse table with the right primary key",
+      "Reviewing slow queries and joins",
+      "Planning ingestion and materialized views"
+    ],
+    "gettingStarted": [
+      "Install the skills with the npx command on this page and pick your agents.",
+      "Ask the agent to design a table for your data.",
+      "Have it review an existing schema against the rules.",
+      "Use the chDB skill for in-process analytics in Python."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "GitHub Copilot",
+      "Codex"
+    ],
+    "limitations": [
+      "Guidance only; pair it with the ClickHouse MCP Server to run queries."
+    ],
+    "links": {
+      "website": "https://clickhouse.com",
+      "github": "https://github.com/ClickHouse/agent-skills",
+      "docs": "https://clickhouse.com/docs"
+    },
+    "checked": "2026-12-13"
   }
 }

@@ -6456,5 +6456,47 @@
       "docs": "https://docs.rootly.com/integrations/mcp-server"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/VictoriaMetrics/mcp-victoriametrics": {
+    "summary": "The VictoriaMetrics MCP Server is VictoriaMetrics' official server for its time-series database. It exposes nearly all of VictoriaMetrics' read-only APIs: querying metrics, listing and exporting metrics, labels and series, analyzing and testing alerting and recording rules, exploring cardinality and metric usage, and tracing and explaining queries. It can also debug relabeling, downsampling and retention settings and works with VictoriaMetrics Cloud. Up-to-date documentation is embedded so the agent can search it offline. It runs over stdio or Streamable HTTP, from a binary or a Docker image.",
+    "pricing": "Free and open source under Apache 2.0.",
+    "requirements": "A VictoriaMetrics single-node, cluster or Cloud instance and its endpoint, plus a token if the instance needs one.",
+    "maker": "VictoriaMetrics",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Read-only access to most VictoriaMetrics APIs",
+      "Alerting and recording rule testing",
+      "Cardinality and usage exploration",
+      "Embedded documentation search",
+      "Binary, Docker and HTTP modes"
+    ],
+    "useCases": [
+      "Asking why a metric spiked and drawing it",
+      "Finding high-cardinality series",
+      "Checking an alerting rule before deploying it"
+    ],
+    "gettingStarted": [
+      "Download a release binary or pull the Docker image.",
+      "Set the instance entrypoint and type, and a bearer token if needed.",
+      "Add the server to your MCP client following the README's client instructions.",
+      "Ask the agent which metrics use the most series."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Answer quality depends heavily on the client and model, as the project notes.",
+      "Tools are read-only, so it cannot change configuration."
+    ],
+    "links": {
+      "website": "https://victoriametrics.com",
+      "github": "https://github.com/VictoriaMetrics/mcp-victoriametrics",
+      "docs": "https://docs.victoriametrics.com"
+    },
+    "checked": "2026-12-13"
   }
 }

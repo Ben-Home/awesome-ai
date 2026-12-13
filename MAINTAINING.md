@@ -5,18 +5,43 @@ This list stays valuable only if it is fresh. The routine below is written so a 
 ## Weekly (every Monday)
 
 1. **Triage.** Read open issues and pull requests. Merge valid additions that follow [CONTRIBUTING.md](CONTRIBUTING.md); fix or close broken-link issues opened by the link checker.
-2. **Discover.** Look for new tools released in the past 7 days in each section's area:
-   - GitHub Trending (daily/weekly), Hugging Face trending models and spaces, Hacker News front page.
-   - Product launches and changelogs of the tools already listed (a big release can change an entry's description or ranking).
-   - Communities per category: r/LocalLLaMA, r/StableDiffusion, r/ClaudeAI, r/ChatGPTCoding, r/aivideo, r/gamedev, r/aigamedev.
-3. **Verify before adding.** Open every new link. It must work, be the official source, and for repos not be archived. Check the license: mark non-commercial models with `NC`.
-4. **Prune.** Re-check entries whose status is uncertain: company pivoted or shut down, repo archived, license changed. Remove or update them. Never keep an entry you could not verify.
-5. **Log.** Add a dated entry at the top of [CHANGELOG.md](CHANGELOG.md): what was added, removed or changed, in one line each. Update the "Last updated" date in the README.
-6. **Approve setup commands.** Run `node scripts/commands.mjs check`. For every command it lists as waiting: open the project's own docs or README, confirm the command is there word for word, then run `node scripts/commands.mjs approve "<entry name>"`. See the rules below.
-7. **Commit** with the message `Weekly update YYYY-MM-DD`.
-8. **Release.** Push, then publish a GitHub release named after the date (`gh release create YYYY-MM-DD --notes-file <that day's CHANGELOG section>`), so people who watch releases get the update.
+2. **Discover.** Look for new tools in each section's area. MCP servers and agent skills grow fastest, so search them every week:
+   - **MCP servers:** new entries in [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) and [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers), the [official MCP Registry](https://registry.modelcontextprotocol.io), and vendor announcements of official servers.
+   - **Skills and plugins:** `gh search repos --topic agent-skills --sort stars`, the same for `claude-skills` and `claude-code-plugin`, [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official), and official skill repositories from companies whose products are on the list.
+   - Everything else: GitHub Trending, Hugging Face trending models and spaces, Hacker News front page, product changelogs of listed tools, and r/LocalLLaMA, r/StableDiffusion, r/ClaudeAI, r/ChatGPTCoding, r/aivideo, r/gamedev, r/aigamedev.
+3. **Pick.** An entry must be official or open source, maintained (commits in the last 3 months, not archived, not marked deprecated in its README) and actually used. As a rule of thumb for open-source projects: about 1,000 GitHub stars, or fewer if it is the vendor's own. Skip thin wrappers around a listed tool, demos presented as products, and anything that handles money or credentials without a clearly identified operator.
+4. **Research and add.** For each pick, read its own README, docs and pricing page, then write an entry file (see "Entry files" below) and run `python3 scripts/add-entry.py <files>`. It keeps only setup commands it finds word for word on their source page, runs the lint, approves what passed and makes one commit per entry (`Add <name>`). Fix and re-run any entry it refuses.
+5. **Prune.** Re-check entries whose status is uncertain: company pivoted or shut down, repo archived, license changed. Remove or update them (README line, `data/details` key and approved commands). Never keep an entry you could not verify.
+6. **Log.** Add a dated entry at the top of [CHANGELOG.md](CHANGELOG.md): what was added, removed or changed, grouped by category. Update the "Last updated" date and the entry and command counts at the top of the README (the site build prints them in `site/out/data.json`).
+7. **Check.** `node scripts/commands.mjs check` must report 0 waiting and 0 errors, `node scripts/commands.test.mjs` must pass, and `npm run build` in `site/` must succeed.
+8. **Commit and push** the log as `Weekly update YYYY-MM-DD`. Commits carry no AI attribution (no `Co-Authored-By`, no "Generated with" lines).
+9. **Release.** Publish a GitHub release named after the date (`gh release create YYYY-MM-DD --notes-file <that day's CHANGELOG section>`), so people who watch releases get the update.
 
-Limit a weekly update to the best ~3–10 additions. A short list of good tools beats a long list of everything.
+Aim for 10–30 good additions a week. A short list of good tools beats a long list of everything.
+
+### Entry files
+
+One JSON file per project, read by `scripts/add-entry.py`:
+
+```json
+{
+  "name": "Display Name",
+  "url": "https://the official repo or docs page (the entry's key)",
+  "section": "### Developer Tools & Git",
+  "line": "- [Display Name](url) - One neutral sentence on what it does, ending with a period. `OSS`",
+  "commands": [{ "label": "Claude Code", "command": "exact command", "source": "page where that exact text appears" }],
+  "details": {
+    "summary": "3-6 factual sentences.", "pricing": "...", "requirements": "...", "maker": "...", "license": "SPDX id",
+    "highlights": ["4-6 short phrases"], "useCases": ["3-4"], "gettingStarted": ["3-4 sentences, no commands"],
+    "worksWith": ["Claude Code", "Cursor"], "limitations": ["1-3 sentences"],
+    "links": { "website": "...", "github": "...", "docs": "...", "pricing": "..." }
+  }
+}
+```
+
+- `section` is an existing `###` heading. Tags: one of `OSS`, `Free`, `Freemium`, `Paid`, plus `NC` for non-commercial licenses.
+- Up to three commands, copied character for character from the project's own README or docs. Labels: `Claude Code`, `Codex`, `npx`, `pip`, `uv`, `uvx`, `npm`, `Docker`, `Homebrew`, `Gemini CLI`. No `curl | sh`, `sudo`, chained commands, placeholder hosts, or multi-line commands.
+- `details` is prose only: no commands and no URLs outside `links`.
 
 ## Monthly
 

@@ -418,6 +418,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - npx: `npx @auth0/auth0-mcp-server init --client claude-code`
 - [Buildkite MCP Server](https://buildkite.com/docs/apis/mcp-server) - Buildkite's open-source server, hosted or local, for reading pipelines, builds, job logs and test results and retrying failed jobs from an agent. `Freemium`
   - Claude Code: `claude mcp add --transport http buildkite https://mcp.buildkite.com/mcp`
+- [GitKraken MCP Server](https://help.gitkraken.com/mcp/mcp-getting-started/) - GitKraken's local server for git operations, issues and pull requests across GitHub, GitLab, Jira and Azure DevOps, shipped with GitLens and the GitKraken CLI. `Freemium`
+  - Claude Code: `claude mcp add -t stdio gitkraken gk mcp`
+  - Homebrew: `brew install gitkraken-cli`
 
 ### Databases & Data
 

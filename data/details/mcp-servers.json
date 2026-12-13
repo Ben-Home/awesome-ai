@@ -6280,5 +6280,52 @@
       "pricing": "https://buildkite.com/pricing"
     },
     "checked": "2026-12-13"
+  },
+  "https://help.gitkraken.com/mcp/mcp-getting-started/": {
+    "summary": "The GitKraken MCP Server is a local server from GitKraken that connects an AI assistant to git history, branches, issues, pull requests and multi-repo workflows. It wraps git operations together with GitHub, GitLab, Jira and Azure DevOps actions, and adds tools that use GitKraken features such as the GitLens commit composer. It installs automatically with the GitLens extension in VS Code-based editors, or runs from the GitKraken CLI for terminal agents. The server also ships prompts that tell the model when and how to use each tool.",
+    "pricing": "Installing the server is free with GitLens or the GitKraken CLI; it needs a GitKraken account, and some GitKraken features it uses belong to paid plans.",
+    "requirements": "A GitKraken account; GitLens 17.5 or later in VS Code 1.101 or later, or the GitKraken CLI signed in for CLI-based agents.",
+    "maker": "GitKraken",
+    "license": "Proprietary",
+    "highlights": [
+      "Git, issue and pull request tools in one server",
+      "Works across GitHub, GitLab, Jira and Azure DevOps",
+      "Bundled with GitLens",
+      "Curated prompts for tool use",
+      "Runs on macOS, Windows and Linux"
+    ],
+    "useCases": [
+      "Listing the issues assigned to you and starting a branch for one",
+      "Writing commit messages and grouping changes into commits",
+      "Reviewing and creating pull requests from the editor"
+    ],
+    "gettingStarted": [
+      "Install GitLens in your editor, or install the GitKraken CLI with Homebrew or Winget.",
+      "Sign in to your GitKraken account from the CLI before configuring a terminal agent.",
+      "Add the server to Claude Code with the command on this page and check it with the MCP list.",
+      "Ask the agent which issues are assigned to you."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Gemini CLI",
+      "VS Code",
+      "Cursor",
+      "Windsurf",
+      "Kiro",
+      "JetBrains IDEs"
+    ],
+    "limitations": [
+      "Requires a GitKraken account even for local git tools.",
+      "The GitKraken CLI is proprietary software."
+    ],
+    "links": {
+      "website": "https://www.gitkraken.com",
+      "github": "https://github.com/gitkraken/mcp",
+      "docs": "https://help.gitkraken.com/mcp/mcp-getting-started/",
+      "pricing": "https://www.gitkraken.com/pricing"
+    },
+    "checked": "2026-12-13"
   }
 }

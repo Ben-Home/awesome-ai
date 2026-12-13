@@ -880,6 +880,20 @@
         }
       ]
     },
+    "https://help.gitkraken.com/mcp/mcp-getting-started/": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add -t stdio gitkraken gk mcp",
+          "approved": "2026-12-13"
+        },
+        {
+          "label": "Homebrew",
+          "command": "brew install gitkraken-cli",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

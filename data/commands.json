@@ -1322,6 +1322,15 @@
         }
       ]
     },
+    "https://github.com/localstack/localstack-mcp-server": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx -y @localstack/localstack-mcp-server init",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {

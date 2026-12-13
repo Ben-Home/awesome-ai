@@ -6368,5 +6368,51 @@
       "github": "https://github.com/jsdelivr/globalping-mcp-server"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/localstack/localstack-mcp-server": {
+    "summary": "The LocalStack MCP Server is LocalStack's official server for managing its cloud emulators from an AI agent. It can start, stop and monitor the LocalStack for AWS, Azure and Snowflake emulators, deploy CDK, Terraform and SAM projects to them, and analyze LocalStack logs. It explains IAM denials from LocalStack's policy evaluation and suggests least-privilege policies, injects faults and network latency for resilience tests, and manages state through Cloud Pods and file exports. Further tools search the LocalStack docs, replicate external AWS resources, inspect application traces with App Inspector and manage ephemeral cloud instances. LocalStack labels the server an experimental public preview.",
+    "pricing": "The server is open source under Apache 2.0. Every tool needs a LocalStack auth token, so use depends on the LocalStack plan tied to your account.",
+    "requirements": "Node.js or Docker, Docker for the emulator, a LocalStack account and auth token; the AWS and Azure client tools need the matching CLIs.",
+    "maker": "LocalStack",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Runs AWS, Azure and Snowflake emulators",
+      "Deploys CDK, Terraform and SAM projects",
+      "IAM denial analysis with suggested fixes",
+      "Chaos and latency injection",
+      "Setup wizard configures several clients"
+    ],
+    "useCases": [
+      "Deploying infrastructure locally and checking which resources came up",
+      "Fixing AccessDenied errors with least-privilege policies",
+      "Testing retry logic under injected latency",
+      "Generating integration tests against emulated services"
+    ],
+    "gettingStarted": [
+      "Run the setup wizard on this page and pick your MCP clients.",
+      "Provide your LocalStack auth token when the wizard asks.",
+      "Ask the agent to start LocalStack and deploy your infrastructure folder.",
+      "Use the infrastructure-tester prompt to validate resources and write tests."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Codex",
+      "OpenCode",
+      "Antigravity"
+    ],
+    "limitations": [
+      "Released as an experimental public preview.",
+      "All tools require a LocalStack auth token."
+    ],
+    "links": {
+      "github": "https://github.com/localstack/localstack-mcp-server",
+      "website": "https://www.localstack.cloud",
+      "docs": "https://docs.localstack.cloud",
+      "pricing": "https://www.localstack.cloud/pricing"
+    },
+    "checked": "2026-12-13"
   }
 }

@@ -524,6 +524,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Globalping MCP Server](https://github.com/jsdelivr/globalping-mcp-server) - jsDelivr's hosted server for running ping, traceroute, DNS, MTR and HTTP tests from Globalping's worldwide probe network. `Free`
   - Claude Code: `claude mcp add --transport http globalping https://mcp.globalping.dev/mcp`
   - Codex: `codex mcp add globalping --url https://mcp.globalping.dev/mcp`
+- [LocalStack MCP Server](https://github.com/localstack/localstack-mcp-server) - LocalStack's server that lets an agent run the local AWS, Azure and Snowflake emulators, deploy CDK, Terraform and SAM projects, analyze IAM denials and inject chaos faults. `Freemium`
+  - npx: `npx -y @localstack/localstack-mcp-server init`
 
 ### Productivity & Knowledge
 

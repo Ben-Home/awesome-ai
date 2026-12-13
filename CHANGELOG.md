@@ -2,6 +2,15 @@
 
 New tools, removals and fixes, newest first. Watch the repo (Custom → Releases) or star it to follow along.
 
+## 2026-12-13
+
+- 14 new entries: official MCP servers for CI, observability, incident response and backends, plus official skill collections from data and cloud vendors, each checked against its own docs.
+- MCP Servers, Developer Tools & Git: GitKraken MCP Server, Buildkite MCP Server.
+- MCP Servers, Browser & Web: Browserless MCP Server.
+- MCP Servers, Databases & Data: AntV MCP Server Chart, Appwrite MCP Server.
+- MCP Servers, Cloud & Infrastructure: LocalStack MCP Server, Rootly MCP Server, Globalping MCP Server, VictoriaMetrics MCP Server.
+- Agent Skills, Official Collections: Azure Skills Plugin, DuckDB Skills, ClickHouse Agent Skills, Databricks Agent Skills, AntV Chart Visualization Skills.
+
 ## 2026-12-12
 
 - 42 new entries, picked from the most active and official servers in awesome-mcp-servers and the most used skill repositories, each checked against its own docs.

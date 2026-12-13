@@ -3,10 +3,10 @@
 # Awesome AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **A curated, hand-checked list of AI tools, MCP servers, agent skills and open models.**
-542 entries in 15 categories, 506 with a copy-paste setup command.
+556 entries in 15 categories, 528 with a copy-paste setup command.
 
-[![Entries](https://img.shields.io/badge/entries-542-6366f1?style=flat-square)](#-contents)
-[![Setup commands](https://img.shields.io/badge/setup%20commands-506-0ea5e9?style=flat-square)](SECURITY.md)
+[![Entries](https://img.shields.io/badge/entries-556-6366f1?style=flat-square)](#-contents)
+[![Setup commands](https://img.shields.io/badge/setup%20commands-528-0ea5e9?style=flat-square)](SECURITY.md)
 [![MCP server](https://img.shields.io/badge/MCP-server-84cc16?style=flat-square)](#-use-this-list-from-your-ai)
 [![Updated twice a week](https://img.shields.io/github/last-commit/YusufStar/awesome-ai?style=flat-square&label=updated)](CHANGELOG.md)
 [![Stars](https://img.shields.io/github/stars/YusufStar/awesome-ai?style=flat-square&color=f59e0b)](https://github.com/YusufStar/awesome-ai/stargazers)
@@ -110,8 +110,8 @@ The server is read-only: it returns commands, and your agent shows them to you b
 | 🔎 | [Search & Research](#search--research) | 7 |
 | ✍️ | [Writing & Productivity](#writing--productivity) | 10 |
 | 🧑‍💻 | [Coding Agents & IDEs](#coding-agents--ides) | 25 |
-| 🔌 | [MCP Servers](#mcp-servers) | 136 |
-| 🧩 | [Agent Skills & Plugins](#agent-skills--plugins) | 73 |
+| 🔌 | [MCP Servers](#mcp-servers) | 145 |
+| 🧩 | [Agent Skills & Plugins](#agent-skills--plugins) | 78 |
 | 🤖 | [Agent Frameworks](#agent-frameworks) | 15 |
 | 🧠 | [Open Models & Local AI](#open-models--local-ai) | 19 |
 | 🛠️ | [LLM Developer Tools](#llm-developer-tools) | 20 |

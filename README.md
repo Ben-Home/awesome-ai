@@ -5,7 +5,7 @@
 **A curated, weekly-updated list of AI tools, MCP servers, agent skills and open models, sorted by category.**
 542 entries in 15 categories, 506 with a copy-paste setup command.
 
-[**Browse the website**](https://awesome-ai.yusufstar.com) · [Connect your AI](#use-this-list-from-your-ai) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
+[**Browse the website**](https://awesome-ai.yusufstar.com) · [Connect your AI](#use-this-list-from-your-ai) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [Sponsor](https://github.com/sponsors/YusufStar)
 
 <sub>Last updated: 2026-12-12 · Every link checked by hand and by a weekly link checker.</sub>
 
@@ -1470,6 +1470,12 @@ Courses, docs, leaderboards, newsletters and communities to stay current.
 Know a tool that belongs here, or spotted a dead link? Read [CONTRIBUTING.md](CONTRIBUTING.md) and open an issue or pull request.
 
 If this list saved you time, **star the repo** so others can find it too.
+
+## Sponsors
+
+Keeping every entry and setup command checked takes time each week. If the list is useful to you or your company, you can support it through [GitHub Sponsors](https://github.com/sponsors/YusufStar).
+
+Sponsorship never buys a place on the list or a better position in it. Sponsors are named only in this section.
 
 ## License
 

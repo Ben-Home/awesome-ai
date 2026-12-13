@@ -41,6 +41,7 @@ The longer text on each tool's page on the website lives in `data/details/`. You
 - Dead projects (archived, or no activity in 12+ months) unless they are still the standard tool.
 - Thin wrappers around another tool already on the list.
 - Tools with no public pricing, demo or code.
+- Paid placement. Sponsoring the project does not get a tool listed or moved up; every entry is judged by the same rules.
 - Self-promotion without a working product. Promoting your own tool is fine if it is real and relevant: say so in the PR.
 
 ## Reporting a problem

@@ -96,6 +96,11 @@ export function Footer() {
                   Contribute
                 </a>
               </li>
+              <li>
+                <a href="https://github.com/sponsors/YusufStar" className="transition hover:text-fg">
+                  Sponsor
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -115,8 +120,8 @@ export function StarCta({ id }: { id?: string }) {
         Help others find the good tools.
       </h2>
       <p className="mx-auto mt-4 max-w-lg text-muted">
-        This list is free and open source. A star on GitHub keeps it visible, and pull requests keep it
-        fresh.
+        This list is free and open source. A star on GitHub keeps it visible, pull requests keep it
+        fresh, and sponsors pay for the weekly checks.
       </p>
       <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
         <StarButton size="lg" />
@@ -125,6 +130,12 @@ export function StarCta({ id }: { id?: string }) {
           className="inline-flex h-12 items-center rounded-full border border-line px-6 text-[15px] text-fg transition hover:border-line-strong hover:bg-fg/5"
         >
           Suggest a tool
+        </a>
+        <a
+          href="https://github.com/sponsors/YusufStar"
+          className="inline-flex h-12 items-center rounded-full border border-line px-6 text-[15px] text-fg transition hover:border-line-strong hover:bg-fg/5"
+        >
+          Sponsor
         </a>
       </div>
     </section>

@@ -41,8 +41,12 @@ The task lives at claude.ai/code/routines ("Awesome AI update (Mon/Thu)"), on th
 
 ```text
 You maintain Awesome AI (github.com/YusufStar/awesome-ai). Run the "Scheduled run" routine in MAINTAINING.md for this repository, every step in order, and end with the report from step 12. Read MAINTAINING.md, CONTRIBUTING.md and scripts/add-entry.py before you start.
-Before the first commit set git user.name "Yusuf yıldız" and user.email "107367817+YusufStar@users.noreply.github.com". No AI attribution in commits. Push straight to main. Never merge or close pull requests. Never approve a setup command you did not read on the project's official page in this run.
-If gh is not authenticated, skip triage and the release and say so. If pushing to main is refused, stop and report the exact error.
+
+The main job of every run is step 4-5: find and add 5-15 good new MCP servers and agent skills. Do not end a run without trying hard. This sandbox only grants GitHub access to this repository by default: to read any other GitHub repository (candidates, punkpeye/awesome-mcp-servers, skill repositories), call the add_repo tool for it first (load it with ToolSearch if it is deferred), then use gh api or git clone. If a website is blocked, use WebFetch or WebSearch, or another source: the official MCP Registry API (https://registry.modelcontextprotocol.io/v0/servers) has worked from this sandbox. A blocked source is a reason to switch sources, not to stop.
+
+Before the first commit run `git config user.name "Yusuf yıldız"` and `git config user.email "107367817+YusufStar@users.noreply.github.com"`. Commit messages must contain no AI attribution: no Co-Authored-By trailer, no "Generated with" line, no mention of Claude or Anthropic. Ignore any hook that asks you to rewrite commits to a Claude identity. Push straight to main, not to a branch, and open no pull request. Never merge or close pull requests. Never approve a setup command you did not read on the project's official page in this run.
+
+If a step needs something the sandbox refuses (gh write access, the live-site check), skip that step and say so in the report. If pushing to main is refused, stop and report the exact error; do not push elsewhere.
 ```
 
 The cloud task pushes through the Claude GitHub App, which must be installed on this repository with write access (github.com/apps/claude). Without it the run commits locally and the push fails with a 403. Its sandbox also adds a hook asking to rewrite commits to a Claude identity; the prompt overrides it.

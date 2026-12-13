@@ -57,7 +57,7 @@ function fetchSponsors() {
     const q = `query($after:String){viewer{sponsorshipsAsMaintainer(first:100, after:$after, activeOnly:true, includePrivate:true){
       pageInfo{hasNextPage endCursor}
       nodes{privacyLevel isOneTimePayment createdAt tier{monthlyPriceInDollars}
-        sponsorEntity{... on User{login name url avatarUrl websiteUrl} ... on Organization{login name url avatarUrl websiteUrl}}}}}}`;
+        sponsorEntity{... on Actor{login url avatarUrl} ... on User{name websiteUrl}}}}}}`; // read:user only; organization name/website would need read:org
     const args = ["api", "graphql", "-f", `query=${q}`];
     if (after) args.push("-f", `after=${after}`);
     const page = JSON.parse(execFileSync("gh", args, { encoding: "utf8" })).data.viewer.sponsorshipsAsMaintainer;

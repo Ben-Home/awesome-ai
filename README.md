@@ -107,9 +107,9 @@ The server is read-only: it returns commands, and your agent shows them to you b
 <!-- CONTENTS:START -->
 | | Category | Entries |
 |:-:|---|--:|
-| 💬 | [Chat Assistants](#chat-assistants) | 14 |
+| 💬 | [Chat Assistants](#chat-assistants) | 16 |
 | 🔎 | [Search & Research](#search--research) | 7 |
-| ✍️ | [Writing & Productivity](#writing--productivity) | 11 |
+| ✍️ | [Writing & Productivity](#writing--productivity) | 9 |
 | 🧑‍💻 | [Coding Agents & IDEs](#coding-agents--ides) | 25 |
 | 🔌 | [MCP Servers](#mcp-servers) | 145 |
 | 🧩 | [Agent Skills & Plugins](#agent-skills--plugins) | 78 |
@@ -128,7 +128,7 @@ The server is read-only: it returns commands, and your agent shows them to you b
 
 ## 💬 <a name="chat-assistants"></a>Chat Assistants
 
-General-purpose AI assistants and open-source chat interfaces you can self-host.
+General-purpose AI assistants, agent workspaces that turn a goal into finished work, and open-source chat interfaces you can self-host.
 
 ### Assistants
 
@@ -140,6 +140,11 @@ General-purpose AI assistants and open-source chat interfaces you can self-host.
 - [Mistral Vibe](https://chat.mistral.ai) - Mistral AI's assistant (formerly Le Chat) for chat, research and coding, from a European provider. `Freemium`
 - [DeepSeek](https://chat.deepseek.com) - Chat interface for DeepSeek's open-weight models, including a reasoning mode. `Free`
 - [Meta AI](https://www.meta.ai) - Meta's assistant available on the web and inside WhatsApp, Instagram and Messenger. `Free`
+
+### AI Agents & Workspaces
+
+- [Genspark](https://www.genspark.ai) - All-in-one AI workspace that produces slides, docs, sheets, images and research with agents. `Freemium`
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop workspace that coordinates specialist agents to produce reports, editable presentations and other project deliverables. `OSS`
 
 ### Open-Source Chat UIs
 
@@ -180,8 +185,6 @@ AI for writing, meetings, notes, presentations and translation.
 - [Grammarly](https://www.grammarly.com) - Writing assistant (now part of Superhuman) for grammar, tone and AI text generation that works across apps and websites. `Freemium`
 - [Notion AI](https://www.notion.com/product/ai) - AI search, writing, analysis and agents built into the Notion workspace. `Paid`
 - [Gamma](https://gamma.app) - Generates presentations, documents and web pages from a text prompt. `Freemium`
-- [Genspark](https://www.genspark.ai) - All-in-one AI workspace that produces slides, docs, sheets, images and research with agents. `Freemium`
-- [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop workspace that coordinates specialist agents to produce reports, editable presentations and other project deliverables. `OSS`
 
 ### Meetings, Notes & Transcription
 

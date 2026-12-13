@@ -134,53 +134,6 @@
     },
     "checked": "2026-12-10"
   },
-  "https://www.genspark.ai": {
-    "summary": "Genspark is an all-in-one AI workspace in which agents produce slides, documents, spreadsheets, images, video and research from a single request. Its Super Agent hands work to specialised agents such as AI Slides, AI Sheets, AI Docs and Deep Research, and files are kept in AI Drive storage. Add-ons include Genspark Claw, an agent that runs on a rented cloud computer, the Speakly dictation tool and phone calls placed on your behalf. It is available on the web, iOS and Android, with a Chrome extension and a Microsoft Office plugin.",
-    "pricing": "Free plan with 100 credits a day up to a lifetime limit. Plus costs $24.99 a month, or $19.99 a month billed annually, and starts at 10,000 credits a month; Pro is $249.99 a month.",
-    "requirements": "A web browser, or the iOS or Android app, and a Genspark account.",
-    "maker": "Genspark",
-    "highlights": [
-      "Agents for slides, docs, sheets, research, images and video",
-      "Free plan: 100 credits a day and 1 GB of AI Drive",
-      "Plus: $24.99 a month, from 10,000 credits and 50 GB",
-      "Pro: $249.99 a month, from 125,000 credits and 1 TB",
-      "Team: $40 per seat a month with 10,000 credits per seat",
-      "Site labels the current release AI Workspace 6.0"
-    ],
-    "useCases": [
-      "Generating a slide deck or report from one prompt",
-      "Building a spreadsheet from researched data",
-      "Creating images, video and audio in one place",
-      "Delegating phone calls and multi-step tasks to agents"
-    ],
-    "gettingStarted": [
-      "Open the Genspark website or install the iOS or Android app.",
-      "Create a free account to receive daily credits.",
-      "Describe a task to Super Agent, such as a deck on a topic.",
-      "Open the result in AI Slides, AI Docs or AI Sheets to refine it.",
-      "Upgrade to a paid plan when you need to export or download files."
-    ],
-    "worksWith": [
-      "Chrome",
-      "Microsoft Office",
-      "Salesforce",
-      "GPT Image 2",
-      "Nano Banana",
-      "Claude Sonnet 5",
-      "Grok 4.7",
-      "Seedance 2.5"
-    ],
-    "limitations": [
-      "On the free plan every agent turn uses credits, and downloads and exports need a paid plan.",
-      "Genspark Claw needs a separate Cloud Computer subscription.",
-      "Flagship models and video, audio and music generation use credits even on paid plans."
-    ],
-    "links": {
-      "website": "https://www.genspark.ai",
-      "docs": "https://www.genspark.ai/helpcenter/membership-plans"
-    },
-    "checked": "2026-12-10"
-  },
   "https://www.granola.ai": {
     "summary": "Granola is an AI notepad for people who spend much of the day in meetings. You jot rough notes during a call and it combines them with the transcript to produce clean notes, action items and follow-ups. It captures audio on the device itself, so no bot joins the meeting and it works with any meeting app. Chat can query past meetings, and notes can be exposed to other AI tools through MCP. Apps are available for desktop, iOS, Android and Apple Watch.",
     "pricing": "Basic is free and keeps 30 days of meeting history. Business costs $14 per user a month and Enterprise starts at $35 per user a month.",
@@ -455,51 +408,5 @@
       "docs": "https://developers.deepl.com/docs"
     },
     "checked": "2026-12-10"
-  },
-  "https://github.com/Orkas-AI/Orkas": {
-    "summary": "Orkas is an open-source desktop app that works as a team of AI agents. You give the Commander a goal; it handles small tasks itself and, for bigger work, splits it into to-dos and hands each part to a specialist agent, then combines the results. Sixteen specialists ship with the app, covering research reports, articles and newsletters, slide decks, Word, Excel and PDF files, images, video and voice-overs, websites and e-commerce work. Projects keep the goal, rules, memory and files together so later conversations pick up where earlier ones stopped, and it can also coordinate coding agents such as Claude Code and Codex.",
-    "pricing": "The app is free and MIT licensed. The packaged app includes starter credits for the built-in Orkas model; after that you buy credits, choose a paid plan or add your own provider keys (provider charges are separate). Paid plans add monthly credits, cloud sync, more shared projects and web-app publishing.",
-    "requirements": "Packaged installers for macOS 12+ (Apple Silicon and Intel) and Windows 10+, with a free Orkas account. Linux (glibc 2.34+, x64 or arm64) runs from source only, which needs Node 22.12+ and no account.",
-    "maker": "Orkas",
-    "license": "MIT",
-    "highlights": [
-      "Commander that plans work and delegates it to specialist agents",
-      "16 built-in specialists, more in an agent marketplace",
-      "Runs Claude Code, Codex, OpenCode, OpenClaw and Hermes-Agent as local sessions",
-      "Projects with goals, rules, memory and files, plus to-dos and scheduled automations",
-      "Reports, editable slide decks, office files, images, video and voice-overs",
-      "Local-first: data, keys and agents stay on your disk by default"
-    ],
-    "useCases": [
-      "Turn project material into a sourced report and a matching slide deck",
-      "Produce marketing content: posts, newsletters, product pages and short videos",
-      "Run weekly store operations: sales briefs, review replies and listing changes",
-      "Hand a coding task to Claude Code or Codex and the review to another agent"
-    ],
-    "gettingStarted": [
-      "Download the packaged app for macOS or Windows and sign in with a free Orkas account, or run it from source on Linux.",
-      "Use the built-in model's starter credits, or add your own provider keys under Settings, Models.",
-      "Create a project, add your files and describe the goal to the Commander.",
-      "Review the to-dos it proposes, then let the specialists produce the deliverables."
-    ],
-    "worksWith": [
-      "Claude Code",
-      "Codex",
-      "OpenCode",
-      "OpenClaw",
-      "Hermes-Agent"
-    ],
-    "limitations": [
-      "Shared projects, cloud sync and web-app publishing are only in the packaged app, not in the open-source build.",
-      "Linux has no installer yet; it runs from source.",
-      "Output quality depends on the model you use, and long multi-agent runs use more credits or provider tokens."
-    ],
-    "links": {
-      "website": "https://orkas.ai",
-      "github": "https://github.com/Orkas-AI/Orkas",
-      "docs": "https://github.com/Orkas-AI/Orkas#readme",
-      "pricing": "https://orkas.ai/pricing"
-    },
-    "checked": "2026-12-14"
   }
 }

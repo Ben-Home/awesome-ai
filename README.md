@@ -9,7 +9,7 @@
 [![Setup commands](https://img.shields.io/badge/setup%20commands-528-0ea5e9?style=flat-square)](SECURITY.md)
 [![MCP server](https://img.shields.io/badge/MCP-server-84cc16?style=flat-square)](#-use-this-list-from-your-ai)
 [![Updated twice a week](https://img.shields.io/github/last-commit/YusufStar/awesome-ai?style=flat-square&label=updated)](CHANGELOG.md)
-[![Stars](https://img.shields.io/github/stars/YusufStar/awesome-ai?style=flat-square&color=f59e0b)](https://github.com/YusufStar/awesome-ai/stargazers)
+[![Stars](https://img.shields.io/github/stars/YusufStar/awesome-ai?style=flat-square&color=f59e0b)](https://github.com/YusufStar/awesome-ai)
 [![Sponsors](https://img.shields.io/github/sponsors/YusufStar?style=flat-square&color=ea4aaa&label=sponsors)](https://github.com/sponsors/YusufStar)
 [![License: CC0](https://img.shields.io/badge/license-CC0-64748b?style=flat-square)](LICENSE)
 [![mcptry](https://mcptry.com/badge/io.github.YusufStar/awesome-ai)](https://mcptry.com/servers/io.github.YusufStar/awesome-ai)

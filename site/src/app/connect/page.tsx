@@ -68,6 +68,17 @@ export default function ConnectPage() {
         <div className="mt-4">
           <CopyCommand install={[{ label: "Server URL", command: mcpUrl }]} size="lg" />
         </div>
+        <p className="mt-3 text-sm leading-relaxed text-muted">
+          Also listed on the{" "}
+          <a className="underline hover:text-fg" href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.YusufStar/awesome-ai">
+            official MCP Registry
+          </a>{" "}
+          as <code className="font-mono">io.github.YusufStar/awesome-ai</code> and on{" "}
+          <a className="underline hover:text-fg" href="https://glama.ai/mcp/connectors/io.github.YusufStar/awesome-ai">
+            Glama
+          </a>
+          , where you can check its tools and test it online.
+        </p>
       </section>
 
       <section className="mt-12">

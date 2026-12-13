@@ -63,7 +63,7 @@ Any other client that supports remote MCP servers: add the same address as a Str
 
 </details>
 
-No account, no API key. One-click install links for VS Code and Cursor are on the [Connect page](https://awesome-ai.yusufstar.com/connect).
+No account, no API key. One-click install links for VS Code and Cursor are on the [Connect page](https://awesome-ai.yusufstar.com/connect). The server is also on the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.YusufStar/awesome-ai) as `io.github.YusufStar/awesome-ai`, and on [Glama](https://glama.ai/mcp/connectors/io.github.YusufStar/awesome-ai), where you can browse its tools and test it online.
 
 Then ask things like:
 

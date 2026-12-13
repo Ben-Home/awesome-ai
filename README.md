@@ -521,6 +521,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Railway MCP Server](https://docs.railway.com/ai/mcp-server) - Railway's official hosted server for projects, deploys, databases and automations on Railway. `Freemium`
   - Claude Code: `/plugin install railway@claude-plugins-official`
   - Codex: `codex plugin marketplace add railwayapp/railway-skills`
+- [Globalping MCP Server](https://github.com/jsdelivr/globalping-mcp-server) - jsDelivr's hosted server for running ping, traceroute, DNS, MTR and HTTP tests from Globalping's worldwide probe network. `Free`
+  - Claude Code: `claude mcp add --transport http globalping https://mcp.globalping.dev/mcp`
+  - Codex: `codex mcp add globalping --url https://mcp.globalping.dev/mcp`
 
 ### Productivity & Knowledge
 

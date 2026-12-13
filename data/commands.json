@@ -1305,6 +1305,23 @@
         }
       ]
     },
+    "https://github.com/jsdelivr/globalping-mcp-server": {
+      "hosts": [
+        "globalping.dev"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http globalping https://mcp.globalping.dev/mcp",
+          "approved": "2026-12-13"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add globalping --url https://mcp.globalping.dev/mcp",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {

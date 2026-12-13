@@ -6327,5 +6327,46 @@
       "pricing": "https://www.gitkraken.com/pricing"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/jsdelivr/globalping-mcp-server": {
+    "summary": "The Globalping MCP Server, from the team behind jsDelivr, gives AI models access to Globalping, a free public network of probes for measuring and debugging internet infrastructure. An agent can run ping, traceroute, DNS, MTR and HTTP tests from chosen countries, cities or networks, and compare latency and routing between targets and locations. It is hosted as a Streamable HTTP endpoint and supports OAuth or API token sign-in, which raises the rate limits.",
+    "pricing": "Free to use; signing in with a Globalping account raises the rate limits.",
+    "requirements": "An MCP client that supports remote HTTP servers; a Globalping account is optional.",
+    "maker": "jsDelivr",
+    "license": "Unspecified",
+    "highlights": [
+      "Thousands of probes worldwide",
+      "Ping, traceroute, DNS, MTR and HTTP tests",
+      "Location and network targeting",
+      "OAuth or API token sign-in",
+      "Hosted endpoint, nothing to install"
+    ],
+    "useCases": [
+      "Checking whether a site is reachable from several countries",
+      "Comparing CDN or DNS latency across regions",
+      "Debugging routing problems with traceroute and MTR"
+    ],
+    "gettingStarted": [
+      "Add the hosted server with the Claude Code or Codex command on this page.",
+      "Ask the agent to ping a host from a few countries.",
+      "Sign in when you need higher rate limits.",
+      "Ask for a comparison of two targets from the same locations."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "ChatGPT",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Anonymous use has lower rate limits."
+    ],
+    "links": {
+      "website": "https://globalping.io",
+      "github": "https://github.com/jsdelivr/globalping-mcp-server"
+    },
+    "checked": "2026-12-13"
   }
 }

@@ -3297,5 +3297,41 @@
       "docs": "https://docs.databricks.com/agent-skills/"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/duckdb/duckdb-skills": {
+    "summary": "DuckDB Skills is the DuckDB team's Claude Code plugin of DuckDB-powered skills. It can attach DuckDB database files and keep session state across skills, run SQL or natural-language queries, and read almost any data file, including CSV, JSON, Parquet, Avro, Excel, spatial formats, SQLite and notebooks, locally or from S3, GCS, Azure or HTTPS. Other skills search DuckDB and DuckLake documentation, install DuckDB extensions, and search past Claude Code session logs to recover earlier decisions.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Claude Code and the DuckDB CLI; the install skill can add or update DuckDB extensions.",
+    "maker": "DuckDB",
+    "license": "MIT",
+    "highlights": [
+      "Queries files in many formats with one skill",
+      "Attach-db keeps session state",
+      "Docs search for DuckDB and DuckLake",
+      "Reads from S3, GCS, Azure and HTTPS",
+      "Session-memory search over Claude Code logs"
+    ],
+    "useCases": [
+      "Exploring a Parquet or CSV file without writing code",
+      "Answering questions from a local DuckDB database",
+      "Recovering decisions from earlier Claude Code sessions"
+    ],
+    "gettingStarted": [
+      "Add the DuckDB marketplace and install the plugin with the commands on this page.",
+      "Attach a database file or point the read-file skill at a data file.",
+      "Ask a question in plain language or SQL.",
+      "Update the marketplace and plugin to get new skills."
+    ],
+    "worksWith": [
+      "Claude Code"
+    ],
+    "limitations": [
+      "Packaged as a Claude Code plugin, not for other agents."
+    ],
+    "links": {
+      "website": "https://duckdb.org",
+      "github": "https://github.com/duckdb/duckdb-skills"
+    },
+    "checked": "2026-12-13"
   }
 }

@@ -727,6 +727,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add databricks/databricks-agent-skills`
   - Claude Code: `/plugin install databricks@databricks-agent-skills`
   - Codex: `codex plugin marketplace add databricks/databricks-agent-skills`
+- [DuckDB Skills](https://github.com/duckdb/duckdb-skills) - DuckDB's Claude Code plugin with skills to query databases and any data file, search DuckDB docs and search past Claude Code sessions. `OSS`
+  - Claude Code: `/plugin marketplace add duckdb/duckdb-skills`
+  - Claude Code: `/plugin install duckdb-skills@duckdb-skills`
 
 ### Skill Managers & Directories
 

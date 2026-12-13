@@ -2160,6 +2160,20 @@
         }
       ]
     },
+    "https://github.com/duckdb/duckdb-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add duckdb/duckdb-skills",
+          "approved": "2026-12-13"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install duckdb-skills@duckdb-skills",
+          "approved": "2026-12-13"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

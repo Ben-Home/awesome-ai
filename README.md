@@ -762,6 +762,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin install apollo-skills@apollo-marketplace`
 - [MLflow Skills](https://github.com/mlflow/skills) - MLflow's skills for tracing, evaluating and improving AI agents with MLflow, from instrumenting code to trace analysis, metrics and evaluation. `OSS`
   - npx: `npx skills add mlflow/skills`
+- [Mapbox Agent Skills](https://github.com/mapbox/mapbox-agent-skills) - Mapbox's skills for building map apps on web, iOS, Android and Flutter, covering performance, cartography, search, navigation, token security and migrations. `OSS`
+  - Claude Code: `/plugin marketplace add mapbox/mapbox-agent-skills`
+  - Claude Code: `/plugin install mapbox`
+  - npx: `npx skills add mapbox/mapbox-agent-skills`
 
 ### Skill Managers & Directories
 

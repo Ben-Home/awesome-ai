@@ -2284,6 +2284,25 @@
         }
       ]
     },
+    "https://github.com/mapbox/mapbox-agent-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add mapbox/mapbox-agent-skills",
+          "approved": "2026-12-14"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install mapbox",
+          "approved": "2026-12-14"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add mapbox/mapbox-agent-skills",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

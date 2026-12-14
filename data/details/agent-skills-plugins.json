@@ -3414,5 +3414,44 @@
       "github": "https://github.com/mlflow/skills"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/mapbox/mapbox-agent-skills": {
+    "summary": "Mapbox Agent Skills is Mapbox's collection of skills that teach agents to build Mapbox applications on the web, iOS, Android and Flutter. It covers web performance, framework integration, cartographic style design and quality, search and geocoding, store locators, navigation, geospatial operations and access-token security. Other skills audit existing iOS and Android map code and guide migrations from Google Maps, MapLibre and older SDKs.",
+    "pricing": "Free and open source under the MIT license; Mapbox services have free tiers and usage-based pricing.",
+    "requirements": "A coding agent that supports skills or plugins, and a Mapbox account for the services the code uses.",
+    "maker": "Mapbox",
+    "license": "MIT",
+    "highlights": [
+      "Web, iOS, Android and Flutter",
+      "Cartography and style quality",
+      "Search and navigation patterns",
+      "Token security guidance",
+      "Google Maps and MapLibre migrations"
+    ],
+    "useCases": [
+      "Adding a fast interactive map to a web app",
+      "Building a store locator",
+      "Migrating an app from Google Maps to Mapbox"
+    ],
+    "gettingStarted": [
+      "Add the marketplace and install the plugin in Claude Code, or use the Skills CLI.",
+      "Describe the map feature you want to build.",
+      "Let the agent load the matching platform skill.",
+      "Run the audit skills on existing map code."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "Guides Mapbox APIs specifically, not other map providers."
+    ],
+    "links": {
+      "website": "https://www.mapbox.com",
+      "github": "https://github.com/mapbox/mapbox-agent-skills"
+    },
+    "checked": "2026-12-14"
   }
 }

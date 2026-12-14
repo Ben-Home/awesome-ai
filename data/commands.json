@@ -2275,6 +2275,15 @@
         }
       ]
     },
+    "https://github.com/mlflow/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add mlflow/skills",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

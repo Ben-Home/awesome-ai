@@ -3374,5 +3374,45 @@
       "github": "https://github.com/apollographql/skills"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/mlflow/skills": {
+    "summary": "MLflow Skills is the MLflow project's collection of skills that teach coding agents MLflow's tracing, evaluation and observability features. Skills set up MLflow for GenAI or classic ML, instrument Python and TypeScript apps with tracing, find and analyze traces and multi-turn sessions, query aggregate trace metrics, design scorers and run evaluations, and improve agents with regression tests grounded in traces. Another skill searches the MLflow docs and one connects to SageMaker managed MLflow.",
+    "pricing": "Free and open source under the Apache 2.0 license.",
+    "requirements": "A coding agent that supports skills and an MLflow tracking server.",
+    "maker": "MLflow",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Automatic tracing setup",
+      "Trace and failure analysis",
+      "Evaluation with scorers",
+      "Trace-grounded agent improvement",
+      "MLflow docs search"
+    ],
+    "useCases": [
+      "Adding tracing to a LangChain or OpenAI app",
+      "Finding why an agent run failed",
+      "Measuring an agent's accuracy before a release"
+    ],
+    "gettingStarted": [
+      "Install the skills with the command on this page.",
+      "Point the agent at your MLflow tracking server.",
+      "Ask it to add tracing to your app.",
+      "Ask it to evaluate or debug the traces it collects."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode"
+    ],
+    "limitations": [
+      "Focused on MLflow; other observability tools need their own skills."
+    ],
+    "links": {
+      "website": "https://mlflow.org",
+      "github": "https://github.com/mlflow/skills"
+    },
+    "checked": "2026-12-14"
   }
 }

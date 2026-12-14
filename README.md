@@ -760,6 +760,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add apollographql/skills`
   - Claude Code: `/plugin marketplace add apollographql/skills`
   - Claude Code: `/plugin install apollo-skills@apollo-marketplace`
+- [MLflow Skills](https://github.com/mlflow/skills) - MLflow's skills for tracing, evaluating and improving AI agents with MLflow, from instrumenting code to trace analysis, metrics and evaluation. `OSS`
+  - npx: `npx skills add mlflow/skills`
 
 ### Skill Managers & Directories
 

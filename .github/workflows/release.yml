@@ -1,0 +1,53 @@
+name: Release
+
+# Publishes the newest dated section of CHANGELOG.md as a GitHub release named after its date,
+# or updates that release if it already exists. Cloud scheduled runs cannot create releases,
+# so the routine only writes the changelog and this workflow does the rest.
+
+on:
+  push:
+    branches: [main]
+    paths: [CHANGELOG.md]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read the newest changelog section
+        id: notes
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import re
+          text = open("CHANGELOG.md").read()
+          m = re.search(r"^## (\d{4}-\d{2}-\d{2})\n(.*?)(?=^## |\Z)", text, re.S | re.M)
+          date, body = m[1], m[2].strip()
+          open("notes.md", "w").write(body + "\n")
+          bullets = [l[2:] for l in body.splitlines() if l.startswith("- ")]
+          head = bullets[0].split(":")[0].rstrip(".") if bullets else "Update"
+          names = [n.strip().rstrip(".") for b in bullets[1:] for n in b.split(":", 1)[-1].split(",")]
+          names = [n for n in names if n][:3]
+          if len(names) > 1:
+              head += ", including " + ", ".join(names[:-1]) + " and " + names[-1]
+          print(f"tag={date}")
+          print(f"title={date}: {head}")
+          EOF
+
+      - name: Create or update the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.notes.outputs.tag }}
+          TITLE: ${{ steps.notes.outputs.title }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --title "$TITLE" --notes-file notes.md
+          else
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "$TITLE" --notes-file notes.md --latest
+          fi

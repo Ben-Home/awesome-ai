@@ -472,6 +472,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http appwrite https://mcp.appwrite.io/`
   - Claude Code: `claude mcp add appwrite-zero -- uvx mcp-server-appwrite`
 - [Couchbase MCP Server](https://github.com/Couchbase-Ecosystem/mcp-server-couchbase) - Couchbase's server for querying and inspecting Capella or self-managed clusters, with SQL++ queries, schema inference, cluster health tools and a read-only mode. `OSS`
+- [InfluxDB 3 MCP Server](https://github.com/influxdata/influxdb3_mcp_server) - InfluxData's server for InfluxDB 3 Core, Enterprise, Cloud, Dedicated and Clustered, exposing SQL queries, schema discovery, writes and health checks with tool profiles. `OSS`
 
 ### Cloud & Infrastructure
 

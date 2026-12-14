@@ -6617,5 +6617,43 @@
       "docs": "https://docs.couchbase.com/mcp-server/current/reference/common-overview.html"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/influxdata/influxdb3_mcp_server": {
+    "summary": "InfluxDB 3 MCP Server is InfluxData's official server that connects MCP clients to InfluxDB 3 Core, Enterprise, InfluxDB 3 Cloud, Cloud Dedicated, Clustered and Cloud Serverless. It provides tools, resources and prompts for querying time-series data with SQL, discovering databases, tables and schemas, writing data and checking instance health. Tool profiles such as read-only limit what an agent can do, and query results carry completeness metadata so an agent knows when results were capped.",
+    "pricing": "Free and open source under a choice of the Apache 2.0 or MIT licenses; InfluxDB 3 Core is open source and other InfluxDB products are paid.",
+    "requirements": "An InfluxDB 3 instance with a URL and token, and Node.js 22 or later or Docker.",
+    "maker": "InfluxData",
+    "license": "MIT OR Apache-2.0",
+    "highlights": [
+      "Covers every InfluxDB 3 product",
+      "SQL queries over time-series data",
+      "Schema discovery",
+      "Read-only tool profile",
+      "Completeness metadata on results"
+    ],
+    "useCases": [
+      "Asking questions about metrics or sensor data in plain language",
+      "Exploring the schema of an InfluxDB database",
+      "Checking instance health from a chat"
+    ],
+    "gettingStarted": [
+      "Get the instance URL and a token for your InfluxDB 3 product.",
+      "Configure the server in your MCP client with npx or Docker as the README shows.",
+      "Choose the product type and a read-only tool profile.",
+      "Ask the agent to list databases and query a measurement."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "limitations": [
+      "Version 2.0 changed result formats, so clients that parse responses must follow the new contract."
+    ],
+    "links": {
+      "website": "https://www.influxdata.com",
+      "github": "https://github.com/influxdata/influxdb3_mcp_server"
+    },
+    "checked": "2026-12-14"
   }
 }

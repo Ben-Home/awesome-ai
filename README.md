@@ -471,6 +471,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Appwrite MCP Server](https://github.com/appwrite/mcp) - Appwrite's hosted server for databases, users, functions, teams and storage, with a no-account mode that spins up a temporary project. `OSS`
   - Claude Code: `claude mcp add --transport http appwrite https://mcp.appwrite.io/`
   - Claude Code: `claude mcp add appwrite-zero -- uvx mcp-server-appwrite`
+- [Couchbase MCP Server](https://github.com/Couchbase-Ecosystem/mcp-server-couchbase) - Couchbase's server for querying and inspecting Capella or self-managed clusters, with SQL++ queries, schema inference, cluster health tools and a read-only mode. `OSS`
 
 ### Cloud & Infrastructure
 

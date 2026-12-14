@@ -6577,5 +6577,45 @@
       "pricing": "https://laratranslate.com/pricing"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/Couchbase-Ecosystem/mcp-server-couchbase": {
+    "summary": "Couchbase MCP Server is Couchbase's self-hosted server that lets AI agents work with data in Couchbase Capella or self-managed clusters, and with Operational Insights Enterprise. Its tools cover cluster health and metrics, buckets, scopes and collections, schema inference, document reads and writes, and SQL++ queries, with safety controls through a read-only mode and per-tool disabling. It supports stdio and streamable HTTP transports with OAuth, and is distributed on PyPI and as a Docker image.",
+    "pricing": "Free and open source under the Apache 2.0 license; enterprise support comes with Couchbase AI Data Plane, and Capella has a free tier.",
+    "requirements": "Python 3.11 or later with uv, or Docker, plus a Couchbase cluster connection string and credentials.",
+    "maker": "Couchbase",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Capella and self-managed clusters",
+      "SQL++ queries and schema inference",
+      "Cluster health and metrics tools",
+      "Read-only mode and tool disabling",
+      "stdio or HTTP with OAuth"
+    ],
+    "useCases": [
+      "Exploring an unfamiliar Couchbase dataset",
+      "Investigating cluster health and slow queries",
+      "Writing and testing SQL++ queries with an agent"
+    ],
+    "gettingStarted": [
+      "Create a cluster, for example on the Capella free tier.",
+      "Add the server to your MCP client configuration with uvx or Docker as the README shows.",
+      "Set the connection string and credentials as environment variables.",
+      "Keep read-only mode on until the agent needs to write."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Some operational tools are disabled automatically on Capella."
+    ],
+    "links": {
+      "website": "https://www.couchbase.com",
+      "github": "https://github.com/Couchbase-Ecosystem/mcp-server-couchbase",
+      "docs": "https://docs.couchbase.com/mcp-server/current/reference/common-overview.html"
+    },
+    "checked": "2026-12-14"
   }
 }

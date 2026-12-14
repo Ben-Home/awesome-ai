@@ -6693,5 +6693,43 @@
       "github": "https://github.com/growthbook/growthbook-mcp"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/optuna/optuna-mcp": {
+    "summary": "Optuna MCP is the Optuna team's server for automating optimization and analysis with Optuna, the open-source hyperparameter optimization framework. Its tools create and manage studies, ask for and tell trial results, set samplers and metrics, draw Optuna's visualizations such as optimization history and parameter importance, and launch the Optuna Dashboard. Results can be kept in a storage such as SQLite so a study continues across sessions.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.12 or later with uv, or Docker.",
+    "maker": "Optuna",
+    "license": "MIT",
+    "highlights": [
+      "Studies and trials from a chat",
+      "Optuna's visualizations",
+      "Optuna Dashboard launcher",
+      "Persistent storage option",
+      "Can optimize other MCP tools' inputs"
+    ],
+    "useCases": [
+      "Tuning model hyperparameters with an agent",
+      "Analyzing finished Optuna studies",
+      "Searching parameters for tools such as FFmpeg encoding"
+    ],
+    "gettingStarted": [
+      "Install uv or Docker.",
+      "Add the server to your MCP client configuration as the README shows.",
+      "Pass a storage argument to keep results between sessions.",
+      "Ask the agent to create a study and run trials."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "limitations": [
+      "The agent proposes and records trials, but your own code still has to evaluate them."
+    ],
+    "links": {
+      "website": "https://optuna.org",
+      "github": "https://github.com/optuna/optuna-mcp"
+    },
+    "checked": "2026-12-14"
   }
 }

@@ -591,6 +591,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [GitBook MCP](https://gitbook.com/docs/docs-as-code/gitbook-mcp) - GitBook's official hosted server for creating sites, opening change requests and editing pages in GitBook. `Freemium`
   - Claude Code: `claude mcp add --transport http gitbook https://mcp.gitbook.com/mcp`
   - Codex: `codex mcp add gitbook --url https://mcp.gitbook.com/mcp`
+- [Discourse MCP](https://github.com/discourse/discourse-mcp) - Discourse's server for searching and reading forum topics, posts, users and chat, with opt-in writes, moderation, Data Explorer queries and admin toolsets. `OSS`
+  - npx: `npx -y @discourse/mcp@latest`
 
 ### Design & Creative
 

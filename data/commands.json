@@ -1579,6 +1579,15 @@
         }
       ]
     },
+    "https://github.com/discourse/discourse-mcp": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx -y @discourse/mcp@latest",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

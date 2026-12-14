@@ -6498,5 +6498,43 @@
       "docs": "https://docs.victoriametrics.com"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/discourse/discourse-mcp": {
+    "summary": "Discourse MCP is the Discourse team's stdio server that exposes a Discourse forum to AI agents. It starts read-only and can be pointed at any public site or tethered to one, so an agent can search and filter topics, read posts and replies, look up users, groups, categories and chat messages. Writes such as creating topics, posts and private messages are opt-in behind an explicit flag and API key, and operator-selectable toolsets add moderation queues, Data Explorer queries, theme, webhook and Discourse AI administration.",
+    "pricing": "Free and open source under the MIT license; the Discourse forum it connects to can be self-hosted or hosted by Discourse.",
+    "requirements": "Node.js 24 or later, and a Discourse API key or user API key for private content and writes.",
+    "maker": "Discourse",
+    "license": "MIT",
+    "highlights": [
+      "Read-only by default",
+      "Works with any Discourse site",
+      "Opt-in writes with API keys",
+      "Selectable toolsets",
+      "Data Explorer and moderation tools"
+    ],
+    "useCases": [
+      "Summarizing community discussions on a topic",
+      "Answering support questions from forum history",
+      "Triaging the moderation queue with an agent"
+    ],
+    "gettingStarted": [
+      "Run the server with the npx command on this page.",
+      "Choose a site with the select-site tool or start the server tethered to one.",
+      "Add an API key and the write flag only if the agent must post.",
+      "Limit the toolsets to what the agent needs."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "limitations": [
+      "Admin and write tools need keys with matching permissions on the forum."
+    ],
+    "links": {
+      "website": "https://www.discourse.org",
+      "github": "https://github.com/discourse/discourse-mcp"
+    },
+    "checked": "2026-12-14"
   }
 }

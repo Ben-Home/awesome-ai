@@ -1588,6 +1588,18 @@
         }
       ]
     },
+    "https://github.com/translated/lara-mcp": {
+      "hosts": [
+        "laratranslate.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http lara-translate https://mcp.laratranslate.com/v1",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

@@ -593,6 +593,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Codex: `codex mcp add gitbook --url https://mcp.gitbook.com/mcp`
 - [Discourse MCP](https://github.com/discourse/discourse-mcp) - Discourse's server for searching and reading forum topics, posts, users and chat, with opt-in writes, moderation, Data Explorer queries and admin toolsets. `OSS`
   - npx: `npx -y @discourse/mcp@latest`
+- [Lara Translate MCP](https://github.com/translated/lara-mcp) - Translated's hosted server for Lara Translate, adding context-aware translation, language detection, translation memories and glossaries to an agent. `Freemium`
+  - Claude Code: `claude mcp add --transport http lara-translate https://mcp.laratranslate.com/v1`
 
 ### Design & Creative
 

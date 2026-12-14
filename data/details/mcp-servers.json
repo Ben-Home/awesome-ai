@@ -6536,5 +6536,46 @@
       "github": "https://github.com/discourse/discourse-mcp"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/translated/lara-mcp": {
+    "summary": "Lara Translate MCP connects AI agents to Lara, Translated's translation service built on translation language models trained on professionally translated text. The server translates text with optional context and instructions, detects languages, and manages translation memories and glossaries so terminology stays consistent. The hosted server signs in through the browser with OAuth, so no API key is pasted into the client; a local version is also available from the repository.",
+    "pricing": "Lara Translate has a free plan with a usage quota and paid Pro and Team plans; the server code is MIT licensed.",
+    "requirements": "A Lara Translate account and an MCP client that supports remote servers with OAuth.",
+    "maker": "Translated",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server with browser sign-in",
+      "Context-aware translation",
+      "Translation memories",
+      "Glossaries for consistent terms",
+      "Language detection"
+    ],
+    "useCases": [
+      "Localizing app strings with consistent terminology",
+      "Translating documents in a chat",
+      "Keeping product glossaries applied across translations"
+    ],
+    "gettingStarted": [
+      "Add the hosted server with the command on this page.",
+      "Run the MCP login step in your client and sign in to Lara in the browser.",
+      "Ask the agent to translate text, optionally giving context.",
+      "Set up glossaries or translation memories for recurring terms."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Windsurf"
+    ],
+    "limitations": [
+      "Translation volume beyond the free quota needs a paid plan."
+    ],
+    "links": {
+      "website": "https://laratranslate.com",
+      "github": "https://github.com/translated/lara-mcp",
+      "pricing": "https://laratranslate.com/pricing"
+    },
+    "checked": "2026-12-14"
   }
 }

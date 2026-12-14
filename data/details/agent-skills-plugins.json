@@ -3453,5 +3453,44 @@
       "github": "https://github.com/mapbox/mapbox-agent-skills"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/GoogleChrome/modern-web-guidance": {
+    "summary": "Modern Web Guidance is a set of skills stewarded by the Google Chrome, Microsoft Edge, Mozilla Firefox and MDN teams that puts web platform expertise and browser compatibility data into coding agents. Its CLI returns curated guides into the agent's context so it uses native, current web features instead of older patterns and extra JavaScript. It can also search guides on demand and scan a codebase for legacy patterns to modernize, and its quality is tracked on a public eval dashboard.",
+    "pricing": "Free and open source under the Apache 2.0 license.",
+    "requirements": "Node.js 22 or later and a coding agent that supports skills or plugins.",
+    "maker": "Google Chrome team, with Microsoft Edge, Mozilla Firefox and MDN",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Backed by four browser and docs teams",
+      "Browser compatibility data",
+      "Guide search and retrieval",
+      "Legacy-pattern scan",
+      "Public eval dashboard"
+    ],
+    "useCases": [
+      "Building UI with native dialogs, popovers and view transitions",
+      "Modernizing an older front-end codebase",
+      "Checking whether a web feature is safe to use"
+    ],
+    "gettingStarted": [
+      "Install with the Skills CLI or the Claude Code plugin commands on this page.",
+      "Ask the agent for a front-end feature and let it pull the matching guide.",
+      "Run the legacy scan on an existing project.",
+      "Turn on plugin auto-update to get new guides."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Covers the web platform only, not framework-specific APIs."
+    ],
+    "links": {
+      "website": "https://developer.chrome.com/docs/modern-web-guidance",
+      "github": "https://github.com/GoogleChrome/modern-web-guidance"
+    },
+    "checked": "2026-12-14"
   }
 }

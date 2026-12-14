@@ -766,6 +766,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add mapbox/mapbox-agent-skills`
   - Claude Code: `/plugin install mapbox`
   - npx: `npx skills add mapbox/mapbox-agent-skills`
+- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) - Skills from the Chrome, Edge, Firefox and MDN teams that steer coding agents to current web platform features, with browser compatibility data and a legacy-code scan. `OSS`
+  - npx: `npx skills add GoogleChrome/modern-web-guidance`
+  - Claude Code: `/plugin marketplace add GoogleChrome/modern-web-guidance`
+  - Claude Code: `/plugin install modern-web-guidance@googlechrome`
 
 ### Skill Managers & Directories
 

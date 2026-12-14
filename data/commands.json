@@ -2303,6 +2303,25 @@
         }
       ]
     },
+    "https://github.com/GoogleChrome/modern-web-guidance": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add GoogleChrome/modern-web-guidance",
+          "approved": "2026-12-14"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add GoogleChrome/modern-web-guidance",
+          "approved": "2026-12-14"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install modern-web-guidance@googlechrome",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

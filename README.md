@@ -778,6 +778,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Canva Skills](https://github.com/canva-sdks/canva-skills) - Canva's skills on top of the Canva MCP server for creating, editing, resizing, autofilling and brand-checking designs such as social posts, flyers and ads. `OSS`
   - Claude Code: `/plugin marketplace add canva-sdks/canva-skills`
   - Claude Code: `/plugin install canva@canva-skills`
+- [Pydantic Skills](https://github.com/pydantic/skills) - Pydantic's plugins for adding Logfire observability and querying telemetry, building agents with Pydantic AI and its harness, and validating data with Pydantic. `OSS`
+  - Claude Code: `claude plugin marketplace add pydantic/skills`
+  - Claude Code: `claude plugin install logfire@pydantic-skills`
+  - Claude Code: `claude plugin install ai@pydantic-skills`
 
 ### Skill Managers & Directories
 

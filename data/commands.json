@@ -2359,6 +2359,25 @@
         }
       ]
     },
+    "https://github.com/pydantic/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add pydantic/skills",
+          "approved": "2026-12-14"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install logfire@pydantic-skills",
+          "approved": "2026-12-14"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install ai@pydantic-skills",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

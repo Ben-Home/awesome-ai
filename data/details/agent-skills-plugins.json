@@ -3613,5 +3613,43 @@
       "github": "https://github.com/canva-sdks/canva-skills"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/pydantic/skills": {
+    "summary": "Pydantic Skills is Pydantic's set of plugins for Claude Code, Codex and Cursor. The Logfire plugin adds commands to instrument code with Logfire, query telemetry and debug from traces, with the Logfire MCP server for Codex and Cursor. Other plugins teach agents to build LLM agents with Pydantic AI and extend them with the Pydantic AI harness, to validate data with Pydantic, and, for Codex, to export the agent's own activity traces to Logfire.",
+    "pricing": "Free and open source under the MIT license; Logfire has free and paid plans.",
+    "requirements": "Claude Code, Codex or Cursor; a Logfire account for the Logfire plugin.",
+    "maker": "Pydantic",
+    "license": "MIT",
+    "highlights": [
+      "Logfire instrument, debug and query commands",
+      "Pydantic AI agent-building skills",
+      "Pydantic AI harness skills",
+      "Pydantic validation skill",
+      "Codex trace export to Logfire"
+    ],
+    "useCases": [
+      "Adding observability to a FastAPI app",
+      "Debugging a slow request from its traces",
+      "Building a typed LLM agent with Pydantic AI"
+    ],
+    "gettingStarted": [
+      "Add the marketplace with the command on this page.",
+      "Install the plugins you need, such as logfire and ai.",
+      "Run the instrument command in a Python project to add Logfire.",
+      "Ask the agent to query or debug the resulting telemetry."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "limitations": [
+      "Some plugins are only available for one host, as the README's table shows."
+    ],
+    "links": {
+      "website": "https://pydantic.dev",
+      "github": "https://github.com/pydantic/skills"
+    },
+    "checked": "2026-12-14"
   }
 }

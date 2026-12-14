@@ -426,6 +426,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [GitKraken MCP Server](https://help.gitkraken.com/mcp/mcp-getting-started/) - GitKraken's local server for git operations, issues and pull requests across GitHub, GitLab, Jira and Azure DevOps, shipped with GitLens and the GitKraken CLI. `Freemium`
   - Claude Code: `claude mcp add -t stdio gitkraken gk mcp`
   - Homebrew: `brew install gitkraken-cli`
+- [GrowthBook MCP](https://github.com/growthbook/growthbook-mcp) - GrowthBook's server for creating and managing feature flags and experiments, with bundled GrowthBook skills and read and write passthrough to its API. `OSS`
+  - npx: `npx @growthbook/mcp`
 
 ### Databases & Data
 

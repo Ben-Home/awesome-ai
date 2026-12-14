@@ -894,6 +894,15 @@
         }
       ]
     },
+    "https://github.com/growthbook/growthbook-mcp": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx @growthbook/mcp",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

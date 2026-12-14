@@ -6655,5 +6655,43 @@
       "github": "https://github.com/influxdata/influxdb3_mcp_server"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/growthbook/growthbook-mcp": {
+    "summary": "GrowthBook MCP is GrowthBook's thin server for its open-source feature flagging and experimentation platform. It has four tools: two that list and read GrowthBook skills bundled at build time, and two that pass authenticated read and write requests to the GrowthBook API, split so clients can mark write calls as destructive. A hosted version signs in with OAuth and is used by the Cursor plugin; the local version runs from npm with an API key and works with self-hosted GrowthBook.",
+    "pricing": "Free and open source under the MIT license; GrowthBook itself can be self-hosted for free or used on GrowthBook Cloud with free and paid plans.",
+    "requirements": "Node.js and a GrowthBook API key or personal access token, or OAuth for the hosted server.",
+    "maker": "GrowthBook",
+    "license": "MIT",
+    "highlights": [
+      "Feature flags and experiments from an agent",
+      "Bundled GrowthBook skills",
+      "Separate read and write tools",
+      "Hosted server with OAuth",
+      "Works with self-hosted GrowthBook"
+    ],
+    "useCases": [
+      "Creating a feature flag while writing the code behind it",
+      "Setting up an A/B test from a chat",
+      "Reviewing experiment results"
+    ],
+    "gettingStarted": [
+      "Create an API key or personal access token in GrowthBook.",
+      "Run the package with the npx command on this page and set the key and API URL as environment variables.",
+      "Ask the agent to list the available GrowthBook skills.",
+      "Use the hosted server through the Cursor plugin if you prefer OAuth."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor"
+    ],
+    "limitations": [
+      "Write calls go straight to the GrowthBook API, so review them before approving."
+    ],
+    "links": {
+      "website": "https://www.growthbook.io",
+      "github": "https://github.com/growthbook/growthbook-mcp"
+    },
+    "checked": "2026-12-14"
   }
 }

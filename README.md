@@ -770,6 +770,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add GoogleChrome/modern-web-guidance`
   - Claude Code: `/plugin marketplace add GoogleChrome/modern-web-guidance`
   - Claude Code: `/plugin install modern-web-guidance@googlechrome`
+- [Agent Toolkit for AWS](https://github.com/aws/agent-toolkit-for-aws) - AWS's plugins of skills and AWS MCP Server setup for building and deploying on AWS, building agents on Bedrock and AgentCore, data analytics and DevSecOps. `OSS`
+  - Claude Code: `/plugin install aws-core@claude-plugins-official`
+  - Claude Code: `/plugin install aws-agents@claude-plugins-official`
 
 ### Skill Managers & Directories
 

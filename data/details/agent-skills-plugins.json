@@ -3492,5 +3492,46 @@
       "github": "https://github.com/GoogleChrome/modern-web-guidance"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/aws/agent-toolkit-for-aws": {
+    "summary": "Agent Toolkit for AWS is AWS's generally available set of plugins that give coding agents the tools, knowledge and guardrails to work with AWS. The aws-core plugin covers service selection, CDK and CloudFormation, serverless, containers, storage, observability, billing, SDK usage and deployment. Other plugins cover building AI agents with Amazon Bedrock and AgentCore, data lakes and ETL with S3 Tables, Glue and Athena, startup architecture advice, and incident investigation and security review with AWS's DevSecOps agents. Each plugin bundles the AWS MCP Server configuration.",
+    "pricing": "Free and open source under the Apache 2.0 license; the AWS resources it creates are billed by AWS.",
+    "requirements": "A supported coding agent and AWS credentials for the account it works in.",
+    "maker": "Amazon Web Services",
+    "license": "Apache-2.0",
+    "highlights": [
+      "In Claude's official marketplace",
+      "Infrastructure as code with CDK and CloudFormation",
+      "Bedrock and AgentCore agent building",
+      "S3 Tables, Glue and Athena workflows",
+      "Bundled AWS MCP Server"
+    ],
+    "useCases": [
+      "Deploying an app to AWS with an agent",
+      "Building an agent on Amazon Bedrock AgentCore",
+      "Setting up an Athena and Glue data pipeline"
+    ],
+    "gettingStarted": [
+      "Install the aws-core plugin from Claude's official marketplace with the command on this page.",
+      "Add the agents or data analytics plugins as needed.",
+      "Configure AWS credentials for the agent.",
+      "Describe what you want to build or deploy."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Devin",
+      "Kiro"
+    ],
+    "limitations": [
+      "Agents act on a real AWS account, so scope credentials carefully."
+    ],
+    "links": {
+      "website": "https://aws.amazon.com",
+      "github": "https://github.com/aws/agent-toolkit-for-aws",
+      "docs": "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/aws-cli.html"
+    },
+    "checked": "2026-12-14"
   }
 }

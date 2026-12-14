@@ -2322,6 +2322,20 @@
         }
       ]
     },
+    "https://github.com/aws/agent-toolkit-for-aws": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install aws-core@claude-plugins-official",
+          "approved": "2026-12-14"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install aws-agents@claude-plugins-official",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

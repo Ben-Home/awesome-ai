@@ -2,6 +2,15 @@
 
 New tools, removals and fixes, newest first. Watch the repo (Custom → Releases) or star it to follow along.
 
+## 2026-12-14
+
+- 15 new entries: official MCP servers for databases, security, experimentation and translation, plus official skill collections from Apollo, MLflow, Mapbox, AWS, Google Chrome, incident.io, Canva and Pydantic, each checked against its own docs.
+- MCP Servers, Productivity & Knowledge: Discourse MCP, Lara Translate MCP.
+- MCP Servers, Databases & Data: Couchbase MCP Server, InfluxDB 3 MCP Server.
+- MCP Servers, Developer Tools & Git: GrowthBook MCP, Optuna MCP.
+- MCP Servers, Cloud & Infrastructure: Panther MCP Server.
+- Agent Skills, Official Collections: Apollo GraphQL Skills, MLflow Skills, Mapbox Agent Skills, Modern Web Guidance, Agent Toolkit for AWS, incident.io Skills, Canva Skills, Pydantic Skills.
+
 ## 2026-12-13
 
 - 14 new entries: official MCP servers for CI, observability, incident response and backends, plus official skill collections from data and cloud vendors, each checked against its own docs.

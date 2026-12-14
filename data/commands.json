@@ -2336,6 +2336,15 @@
         }
       ]
     },
+    "https://github.com/incident-io/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install incident-io@claude-plugins-official",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

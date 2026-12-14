@@ -773,6 +773,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Agent Toolkit for AWS](https://github.com/aws/agent-toolkit-for-aws) - AWS's plugins of skills and AWS MCP Server setup for building and deploying on AWS, building agents on Bedrock and AgentCore, data analytics and DevSecOps. `OSS`
   - Claude Code: `/plugin install aws-core@claude-plugins-official`
   - Claude Code: `/plugin install aws-agents@claude-plugins-official`
+- [incident.io Skills](https://github.com/incident-io/skills) - incident.io's plugin that bundles its skills with the incident.io MCP server, for responding to incidents, on-call schedules and escalations, and writing investigation runbooks. `OSS`
+  - Claude Code: `/plugin install incident-io@claude-plugins-official`
 
 ### Skill Managers & Directories
 

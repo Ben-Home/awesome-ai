@@ -3533,5 +3533,45 @@
       "docs": "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/aws-cli.html"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/incident-io/skills": {
+    "summary": "incident.io Skills is incident.io's official plugin for AI agents, bundling its skills with the hosted incident.io MCP server. Agents can respond to and investigate incidents, look up on-call schedules and escalations, and author the runbooks, skills and architecture docs that incident.io investigations draw on through its Extensions feature. It is listed in Claude's official marketplace and in the Cursor and Codex directories, and can also be installed from the repository.",
+    "pricing": "The plugin is free and open source under the MIT license; it needs an incident.io account, which has free and paid plans.",
+    "requirements": "An incident.io account and a supported agent.",
+    "maker": "incident.io",
+    "license": "MIT",
+    "highlights": [
+      "Bundles the incident.io MCP server",
+      "Incident response and investigation",
+      "On-call and escalation lookups",
+      "Extensions authoring",
+      "In official marketplaces"
+    ],
+    "useCases": [
+      "Investigating a live incident from the terminal",
+      "Checking who is on call",
+      "Writing runbooks for incident.io investigations"
+    ],
+    "gettingStarted": [
+      "Install the plugin from Claude's official marketplace with the command on this page.",
+      "Sign in to incident.io when the MCP server asks.",
+      "Ask about an open incident or the on-call schedule.",
+      "Use the extensions skill to write runbooks and architecture docs."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Antigravity"
+    ],
+    "limitations": [
+      "Only useful with an incident.io workspace."
+    ],
+    "links": {
+      "website": "https://incident.io",
+      "github": "https://github.com/incident-io/skills",
+      "docs": "https://docs.incident.io/ai/remote-mcp"
+    },
+    "checked": "2026-12-14"
   }
 }

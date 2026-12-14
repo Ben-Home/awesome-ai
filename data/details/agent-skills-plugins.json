@@ -3333,5 +3333,46 @@
       "github": "https://github.com/duckdb/duckdb-skills"
     },
     "checked": "2026-12-13"
+  },
+  "https://github.com/apollographql/skills": {
+    "summary": "Apollo GraphQL Skills is Apollo's collection of Agent Skills for working with Apollo tools and GraphQL. It covers Apollo Client for React, Apollo Server, Apollo iOS and Apollo Kotlin, the Rover CLI, GraphOS Factory for building Connectors subgraphs from REST APIs, Apollo MCP Server, and general GraphQL schema and operation design, plus Rust conventions Apollo uses. Skills install with the Skills CLI, the GitHub CLI or as a Claude Code plugin.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "A coding agent that supports Agent Skills.",
+    "maker": "Apollo GraphQL",
+    "license": "MIT",
+    "highlights": [
+      "Apollo Client, Server, iOS and Kotlin",
+      "Rover CLI and GraphOS Factory",
+      "Schema and operation design guides",
+      "Apollo MCP Server skill",
+      "Claude Code plugin or Skills CLI"
+    ],
+    "useCases": [
+      "Designing a GraphQL schema with an agent",
+      "Adding Apollo Client to a React app",
+      "Building a Connectors subgraph from a REST API"
+    ],
+    "gettingStarted": [
+      "Install with the Skills CLI and choose the skills and agents.",
+      "Or add the marketplace and install the plugin in Claude Code.",
+      "Ask the agent for the GraphQL task and let it load the matching skill.",
+      "Update through the CLI or the plugin manager."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "Goose",
+      "OpenCode"
+    ],
+    "limitations": [
+      "The Apollo Connectors skill is deprecated in favor of GraphOS Factory."
+    ],
+    "links": {
+      "website": "https://www.apollographql.com",
+      "github": "https://github.com/apollographql/skills"
+    },
+    "checked": "2026-12-14"
   }
 }

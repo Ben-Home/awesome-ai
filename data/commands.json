@@ -2256,6 +2256,25 @@
         }
       ]
     },
+    "https://github.com/apollographql/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add apollographql/skills",
+          "approved": "2026-12-14"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add apollographql/skills",
+          "approved": "2026-12-14"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install apollo-skills@apollo-marketplace",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

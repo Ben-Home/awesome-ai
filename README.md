@@ -756,6 +756,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [DuckDB Skills](https://github.com/duckdb/duckdb-skills) - DuckDB's Claude Code plugin with skills to query databases and any data file, search DuckDB docs and search past Claude Code sessions. `OSS`
   - Claude Code: `/plugin marketplace add duckdb/duckdb-skills`
   - Claude Code: `/plugin install duckdb-skills@duckdb-skills`
+- [Apollo GraphQL Skills](https://github.com/apollographql/skills) - Apollo GraphQL's skills for Apollo Client, Server, iOS, Kotlin, Rover, GraphOS, Apollo MCP Server and GraphQL schema and operation design. `OSS`
+  - npx: `npx skills add apollographql/skills`
+  - Claude Code: `/plugin marketplace add apollographql/skills`
+  - Claude Code: `/plugin install apollo-skills@apollo-marketplace`
 
 ### Skill Managers & Directories
 

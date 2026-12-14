@@ -3573,5 +3573,45 @@
       "docs": "https://docs.incident.io/ai/remote-mcp"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/canva-sdks/canva-skills": {
+    "summary": "Canva Skills is Canva's collection of agent skills that work with the Canva MCP server. Skills create social media posts, campaigns, thumbnails, flyers and product ads, resize designs for different platforms, bulk-create and autofill designs from data and templates, edit existing designs, apply feedback, review designs and check them against a brand kit. The repository packages the same skills for Claude, Codex, Cursor, Antigravity and ChatGPT.",
+    "pricing": "The skills are free and open source under the Apache 2.0 license; Canva has free and paid plans, and some features such as brand kits need a paid plan.",
+    "requirements": "A Canva account and an agent connected to the Canva MCP server.",
+    "maker": "Canva",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Social posts, flyers and ads",
+      "Resize for each platform",
+      "Bulk create and autofill",
+      "Design feedback and edits",
+      "Brand checks"
+    ],
+    "useCases": [
+      "Producing a set of social posts for a campaign",
+      "Resizing one design for several platforms",
+      "Filling a template from a spreadsheet of products"
+    ],
+    "gettingStarted": [
+      "Add the marketplace and install the plugin with the commands on this page.",
+      "Connect the Canva MCP server and sign in to Canva.",
+      "Ask for a design, naming the format and content.",
+      "Open the result in Canva to finish it."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Antigravity",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "Some skills depend on paid Canva features."
+    ],
+    "links": {
+      "website": "https://www.canva.com",
+      "github": "https://github.com/canva-sdks/canva-skills"
+    },
+    "checked": "2026-12-14"
   }
 }

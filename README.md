@@ -775,6 +775,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin install aws-agents@claude-plugins-official`
 - [incident.io Skills](https://github.com/incident-io/skills) - incident.io's plugin that bundles its skills with the incident.io MCP server, for responding to incidents, on-call schedules and escalations, and writing investigation runbooks. `OSS`
   - Claude Code: `/plugin install incident-io@claude-plugins-official`
+- [Canva Skills](https://github.com/canva-sdks/canva-skills) - Canva's skills on top of the Canva MCP server for creating, editing, resizing, autofilling and brand-checking designs such as social posts, flyers and ads. `OSS`
+  - Claude Code: `/plugin marketplace add canva-sdks/canva-skills`
+  - Claude Code: `/plugin install canva@canva-skills`
 
 ### Skill Managers & Directories
 

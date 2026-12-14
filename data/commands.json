@@ -2345,6 +2345,20 @@
         }
       ]
     },
+    "https://github.com/canva-sdks/canva-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add canva-sdks/canva-skills",
+          "approved": "2026-12-14"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install canva@canva-skills",
+          "approved": "2026-12-14"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

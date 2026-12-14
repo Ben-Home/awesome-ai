@@ -539,6 +539,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Rootly MCP Server](https://github.com/rootlyhq/rootly-mcp-server) - Rootly's hosted server for incidents, alerts, on-call schedules, workflows, status pages and AI SRE investigations, split into toolsets to save context. `Paid`
   - Claude Code: `claude mcp add --transport http rootly https://mcp.rootly.com/mcp`
 - [VictoriaMetrics MCP Server](https://github.com/VictoriaMetrics/mcp-victoriametrics) - VictoriaMetrics' server for querying metrics, exploring labels and cardinality, testing alerting rules and searching embedded docs on a VictoriaMetrics instance. `OSS`
+- [Panther MCP Server](https://github.com/panther-labs/mcp-panther) - Panther's server for its cloud SIEM, letting an agent write and tune detections, query security logs in the data lake and triage alerts. `Paid`
 
 ### Productivity & Knowledge
 

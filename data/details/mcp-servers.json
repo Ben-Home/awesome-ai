@@ -6731,5 +6731,44 @@
       "github": "https://github.com/optuna/optuna-mcp"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/panther-labs/mcp-panther": {
+    "summary": "Panther MCP Server is Panther Labs' server for the Panther security monitoring platform. It lets an agent write and tune detection rules from the IDE, query security logs in Panther's data lake with SQL, and list, comment on, assign and resolve alerts, including starting Panther's AI alert triage. Other tools cover scheduled queries, log sources, data models and users. It runs locally with uvx or Docker, or as an HTTP server.",
+    "pricing": "The server is open source under the Apache 2.0 license; it needs a paid Panther instance.",
+    "requirements": "A Panther instance URL and API token with the permissions the tools need, plus uv or Docker.",
+    "maker": "Panther Labs",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Detection writing and tuning",
+      "SQL over the security data lake",
+      "Alert triage and bulk updates",
+      "AI alert triage summaries",
+      "uvx, Docker or HTTP"
+    ],
+    "useCases": [
+      "Investigating a security alert from a chat",
+      "Drafting a new detection rule in the IDE",
+      "Querying CloudTrail logs for suspicious activity"
+    ],
+    "gettingStarted": [
+      "Create an API token in Panther with the needed permissions.",
+      "Add the server to your MCP client with uvx or Docker as the README shows.",
+      "Set the instance URL and token as environment variables.",
+      "Ask the agent to list recent high-severity alerts."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Goose"
+    ],
+    "limitations": [
+      "Only useful with a Panther account."
+    ],
+    "links": {
+      "website": "https://panther.com",
+      "github": "https://github.com/panther-labs/mcp-panther"
+    },
+    "checked": "2026-12-14"
   }
 }

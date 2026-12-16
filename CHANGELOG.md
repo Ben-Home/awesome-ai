@@ -2,6 +2,12 @@
 
 New tools, removals and fixes, newest first. Watch the repo (Custom → Releases) or star it to follow along.
 
+## 2026-12-16
+
+- 2 new entries from suggestions, each checked against its own docs.
+- MCP Servers, Databases & Data: Improvado MCP (#16).
+- MCP Servers, Browser & Web: Social Fetch MCP (#17).
+
 ## 2026-12-14
 
 - 15 new entries: official MCP servers for databases, security, experimentation and translation, plus official skill collections from Apollo, MLflow, Mapbox, AWS, Google Chrome, incident.io, Canva and Pydantic, each checked against its own docs.

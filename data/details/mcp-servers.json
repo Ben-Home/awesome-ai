@@ -6818,7 +6818,7 @@
   },
   "https://www.socialfetch.dev/docs/integrations/mcp": {
     "summary": "Social Fetch MCP is the official MCP server for Social Fetch, a paid API for public social media and web data run by Social Freak Ltd in the UK. It is a hosted Streamable HTTP endpoint that signs in with OAuth, or with an API key for clients without a browser. Each API endpoint becomes a tool, covering profiles, posts, videos, comments, transcripts and search on platforms such as TikTok, Instagram, YouTube, X, Reddit, LinkedIn, Threads and Facebook. Free helper tools let the agent search the Social Fetch docs, check the account and see the credit balance before spending. The server is read-only and only returns public data.",
-    "pricing": "New accounts get 100 free credits without a card. After that, one-time credit packs start at $59 for 25,000 credits, and monthly plans start at $29 for 18,000 credits. Most lookups cost one credit.",
+    "pricing": "New accounts get 100 free credits without a card. After that, credits come in one-time packs that never expire (25,000 credits cost $59) or monthly plans from $29 for 18,000 credits. Most lookups cost one credit.",
     "requirements": "A Social Fetch account with credits, and an MCP client that supports remote HTTP servers with OAuth, or an API key for clients that cannot open a sign-in window.",
     "maker": "Social Freak Ltd",
     "license": "MIT",

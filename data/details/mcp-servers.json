@@ -6815,5 +6815,54 @@
       "pricing": "https://improvado.io/company/is-improvado-right-for-you"
     },
     "checked": "2026-12-16"
+  },
+  "https://www.socialfetch.dev/docs/integrations/mcp": {
+    "summary": "Social Fetch MCP is the official MCP server for Social Fetch, a paid API for public social media and web data run by Social Freak Ltd in the UK. It is a hosted Streamable HTTP endpoint that signs in with OAuth, or with an API key for clients without a browser. Each API endpoint becomes a tool, covering profiles, posts, videos, comments, transcripts and search on platforms such as TikTok, Instagram, YouTube, X, Reddit, LinkedIn, Threads and Facebook. Free helper tools let the agent search the Social Fetch docs, check the account and see the credit balance before spending. The server is read-only and only returns public data.",
+    "pricing": "New accounts get 100 free credits without a card. After that, one-time credit packs start at $59 for 25,000 credits, and monthly plans start at $29 for 18,000 credits. Most lookups cost one credit.",
+    "requirements": "A Social Fetch account with credits, and an MCP client that supports remote HTTP servers with OAuth, or an API key for clients that cannot open a sign-in window.",
+    "maker": "Social Freak Ltd",
+    "license": "MIT",
+    "highlights": [
+      "Hosted endpoint with OAuth or API key sign-in",
+      "One tool per API endpoint across many social platforms",
+      "Free docs search and balance tools",
+      "Read-only access to public data",
+      "Tool list can be scoped to selected platforms",
+      "Small local stdio server in the repository for local-only clients"
+    ],
+    "useCases": [
+      "Looking up creator profiles and recent posts while building an app",
+      "Pulling YouTube transcripts for summaries",
+      "Researching Reddit and X discussions on a topic",
+      "Testing social data responses before wiring them into a backend"
+    ],
+    "gettingStarted": [
+      "Create a Social Fetch account to receive the free credits.",
+      "Run the Claude Code command on this page, or add the server address in your client's MCP settings.",
+      "Complete the OAuth sign-in in the browser and pick the workspace whose credits the connection should use.",
+      "Ask the agent which account it is connected to, which uses only free tools, then run a real lookup."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "ChatGPT",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Windsurf",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Lookups spend paid credits, including lookups that find nothing.",
+      "Only public content is available; private accounts and posting are not supported.",
+      "The full tool list is very long and uses a lot of agent context unless it is scoped to a few platforms."
+    ],
+    "links": {
+      "website": "https://www.socialfetch.dev",
+      "github": "https://github.com/social-freak-ltd/socialfetch-mcp",
+      "docs": "https://www.socialfetch.dev/docs/integrations/mcp",
+      "pricing": "https://www.socialfetch.dev/pricing"
+    },
+    "checked": "2026-12-16"
   }
 }

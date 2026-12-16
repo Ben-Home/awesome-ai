@@ -321,6 +321,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Docker: `docker pull isokoliuk/mcp-searxng:latest`
 - [Browserless MCP Server](https://docs.browserless.io/ai-integrations/mcp) - Browserless's hosted server for scraping, searching, mapping and crawling sites, exporting pages and running browser agents in cloud browsers that handle anti-bot measures. `Freemium`
   - Codex: `codex mcp add browserless --url https://mcp.browserless.io/mcp`
+- [Social Fetch MCP](https://www.socialfetch.dev/docs/integrations/mcp) - Social Fetch's hosted server for public profiles, posts, comments, transcripts and search results from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and other platforms. `Freemium`
+  - Claude Code: `claude mcp add --transport http socialfetch https://api.socialfetch.dev/mcp`
 
 ### Developer Tools & Git
 

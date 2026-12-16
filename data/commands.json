@@ -430,6 +430,15 @@
         }
       ]
     },
+    "https://www.socialfetch.dev/docs/integrations/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http socialfetch https://api.socialfetch.dev/mcp",
+          "approved": "2026-12-16"
+        }
+      ]
+    },
     "https://github.com/github/github-mcp-server": {
       "hosts": [
         "githubcopilot.com"

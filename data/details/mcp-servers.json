@@ -6770,5 +6770,50 @@
       "github": "https://github.com/panther-labs/mcp-panther"
     },
     "checked": "2026-12-14"
+  },
+  "https://improvado.io/docs-section-topic/improvado-mcp": {
+    "summary": "Improvado MCP is the official MCP server of Improvado, a marketing data platform. It exposes the data sources connected to an Improvado workspace, such as ad platforms, CRMs and analytics tools, to any MCP client through a hosted Streamable HTTP endpoint. Metrics from different sources are harmonized, so the same field means the same thing across channels. Besides read queries, the tools cover governance rules, transformations and campaign actions, and Improvado says account changes are confirmed before they run. Sign-in uses OAuth with the existing Improvado account, so no separate API key is needed.",
+    "pricing": "Improvado's Free Limited plan costs $0 a month and includes limited AI Agent and MCP access with fifty MCP actions a week and one workspace. The MCP Only plan costs $100 a month; the Advanced and Enterprise plans are quoted.",
+    "requirements": "An Improvado account (a standard account, a free account created on Improvado's AI site, or an organization's branded domain) with data sources connected, and an MCP client that supports remote HTTP servers with OAuth.",
+    "maker": "Improvado",
+    "highlights": [
+      "Hosted Streamable HTTP endpoint with OAuth sign-in",
+      "Access to data from over 1,400 marketing and sales sources",
+      "Harmonized metrics across ad channels",
+      "Governance rules for naming, budgets and KPI thresholds",
+      "Same tools as Improvado's own AI Agent",
+      "Listed in the official MCP Registry"
+    ],
+    "useCases": [
+      "Comparing spend and conversions across ad channels",
+      "Building cross-channel performance reports from an agent",
+      "Checking budget pacing and naming rules on live campaigns",
+      "Answering ad-hoc marketing questions with real account data"
+    ],
+    "gettingStarted": [
+      "Create an Improvado account or use an existing one, and connect the data sources you want the agent to see.",
+      "Find your Improvado domain: the standard one, the free-account one or your organization's branded domain, as the setup guide explains.",
+      "Add the endpoint for that domain to your MCP client as a remote HTTP server, following the guide for your client.",
+      "Complete the OAuth sign-in and ask the agent a question about your marketing data."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "ChatGPT",
+      "Codex",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "It only works on data connected through an Improvado workspace, and the free plan is limited to fifty MCP actions a week.",
+      "The endpoint depends on the account's domain, so there is no single copy-paste command.",
+      "Tools can make changes in connected ad accounts, so each action should be reviewed before it runs."
+    ],
+    "links": {
+      "website": "https://improvado.io",
+      "docs": "https://improvado.io/docs-section-topic/improvado-mcp",
+      "pricing": "https://improvado.io/company/is-improvado-right-for-you"
+    },
+    "checked": "2026-12-16"
   }
 }

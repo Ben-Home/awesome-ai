@@ -585,6 +585,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http DropboxMCP https://mcp.dropbox.com/mcp`
   - Codex: `codex mcp add DropboxMCP --url https://mcp.dropbox.com/mcp`
 - [HubSpot MCP Server](https://developers.hubspot.com/mcp) - HubSpot's hosted server for reading and writing CRM records, activities, marketing content and campaigns. `Freemium`
+- [CorpusIQ](https://www.corpusiq.io) - Hosted server that connects AI assistants to 40+ business apps such as QuickBooks, Shopify, Stripe, HubSpot and Google Analytics for source-cited answers. `Paid`
 - [Intercom MCP Server](https://developers.intercom.com/docs/guides/mcp) - Intercom's hosted server for searching conversations and contacts, adding notes and managing Help Center articles. `Paid`
 - [monday.com MCP](https://github.com/mondaycom/mcp) - monday.com's official server, hosted or local, for managing boards, items, columns, users and forms. `Freemium`
   - Gemini CLI: `gemini mcp add -t http monday https://mcp.monday.com/mcp`
